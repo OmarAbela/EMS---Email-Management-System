@@ -1,0 +1,141 @@
+@media (max-width: 1200px) {
+  .comp-1 {
+    flex-direction: column;
+    text-align:center;
+      
+      .comp-1-content {
+         h1 {
+             font-size: 50px;
+             max-width:85vw;
+          }
+          
+          p {
+              font-size: 25px;
+          }
+      }
+      
+      .banner {
+        margin-top:50px;
+    }
+      
+  }
+    
+   .tool-features-list .feature {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+       padding:20px;
+       
+       div#feature-content {
+           margin:0;
+       }
+    }
+    
+    .comp-h2 {
+        font-size: 40px;
+    }
+    
+    .comp-p{
+        font-size: 20px;
+    }
+    
+    .home-cta {
+        padding: 16px 20px;
+        font-size: 18px;
+    }
+    
+    .divider-wide {
+        height: 50px;
+    }
+}
+
+@media (max-width: 800px) {
+    
+    .top-banner {
+        display:none;
+    }
+    
+    .home-page {
+        header {
+            margin-top: 30px;
+            flex-direction: column;
+            
+            
+            .ems-menu {
+                width:100%;
+            }
+        }
+    }
+    
+    .theme-h2 {
+        max-width:none;
+        padding:0 12vw;
+        text-align: center;
+        min-width:0;
+    }
+    
+    .comp-4{
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .comp-5 {
+        flex-direction: column;
+        
+        .mailvise-doc {
+            padding:0;
+        }
+    }
+    
+    footer {
+        .footer-columns {
+            flex-direction: column-reverse;
+            align-items: center;
+            text-align: center;
+        }
+        
+        .footer-links {
+            padding:0;
+        }
+    }
+}
+
+@media (max-width: 730px) {
+    .tool-features-list {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        max-width: none;
+        
+        .feature {
+            max-width: none;
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .theme-h2 {
+        font-size: 23px;
+    }
+    
+    .comp-1 {
+        .comp-1-content {
+             h1 {
+                 font-size: 37px;
+              }
+
+              p {
+                  font-size: 18px;
+              }
+          }
+    }
+    
+    .home-page {
+        header { 
+            .ems-menu {
+                font-size:11px;
+            }
+        }
+    }
+    
+}

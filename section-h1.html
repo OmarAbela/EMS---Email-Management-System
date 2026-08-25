@@ -1,0 +1,37 @@
+<span class="removeComp" id="H1" title="remove component"></span>
+<table bgcolor="{{modH1Bg}}" align="center" style="text-align:center;font-family: Arial, sans-serif;width:600px; margin:auto; border-collapse:collapse;" id="button2-wrapper" class="sec-H deviceWidth" cellpadding="0" border="0" cellpadding="0">
+<tr>
+    <td ng-style="{paddingTop:cta_top_sp, paddingBottom:cta_bottom_sp, paddingLeft:cta_left_sp, paddingRight: cta_right_sp}">
+
+        <table align="{{alignCTA}}" style="margin: auto;border-spacing: 0px; border-collapse: collapse;" border="0" cellpadding="0" cellspacing="0">
+            <tr>
+                <td>  
+                    <div class="mso-cta2">
+                        <v:roundrect class="hide" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="{{CTALink}}" ng-style="{border:cta_border, width:cta_width,height:cta_height,'v-text-anchor':'middle'}" arcsize="{{cta_radius_mso}}" stroked="f" fillcolor="{{cta_bg}}">
+                            <center ng-style="{color:cta_txt_col,'mso-line-height-rule':'exactly','line-height':'30px','font-weight':'600','font-family':'Arial,sans-serif, Helvetica',fontSize:cta_font_size}">{{CTAContent}}</center>
+                        </v:roundrect>
+                    </div>
+
+                            <!--[if !mso]><\!-->
+                            <a class="btn-dark" href="{{CTALink}}" target="_blank" style="text-decoration: none;">
+                                <table width="{{cta_width}}" align="center" border="0" cellspacing="0" cellpadding="0" height="{{cta_height}}" style="min-width:200px;max-width:600px;">
+                                    <tbody>
+                                        <tr>
+                                            <td class="btn-dark" align="center" valign="middle" ng-style="{'min-width': '200px', width:cta_width, textAlign:textDirection, backgroundColor:cta_bg, border:cta_border, 'paddingTop':'0', 'paddingBottom':'0', paddingLeft:cta_left_pad, paddingRight:cta_right_pad, borderRadius:cta_radius, 'word-wrap': 'break-word'}">
+                                                <font face="Helvetica, Arial,sans-serif" color="{{cta_txt_col}}">
+                                                    <a href="{{CTALink}}" target="_blank" ng-style="{'mso-line-height-rule':'exactly',fontSize:cta_font_size, 'line-height':'26px','font-weight':'600', color:cta_txt_col, 'text-decoration': 'none'}" class="btn-dark">
+                                                        <span style="vertical-align: text-bottom;width: 100%;display: inline-block;">{{CTAContent}}</span> 
+                                                    </a>
+                                                </font>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </a>
+                            <!-- <![endif]-->
+                </td>
+            </tr>
+        </table>
+    </td>
+</tr>
+</table>

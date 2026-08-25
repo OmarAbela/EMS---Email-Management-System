@@ -1,0 +1,57 @@
+body {
+  font-family: 'Inter', sans-serif !important;
+}
+
+.divider-wide {
+    height:100px;
+}
+
+.divider-narrow {
+    height:40px;
+}
+
+.theme-cont {
+    padding: 0 3vw;
+}
+
+.theme-h2 {
+    font-size:42px;
+    max-width:30vw;
+    min-width:470px;
+    font-weight:500;
+}
+
+.theme-h3 {
+    font-size: 32px;
+    font-weight: 300;
+}
+
+.comp-h2 {
+    font-size: 60px;
+    font-weight: 300;
+    margin-bottom: 50px;
+}
+
+.comp-p {
+    font-size: 28px;
+    color: #65686c;
+}
+
+.home-cta {
+    color: white;
+    background: #008cfb;
+    padding: 20px 25px;
+    font-size:18px;
+    border-radius: 8px;
+}
+
+
+//dynamically triggered
+
+//accordion item
+.active-trigger {
+    border-right: 4px solid #008cfb;
+    font-weight: 500;
+    color: #008cfb !important;
+    padding-left: 5px !important;
+}

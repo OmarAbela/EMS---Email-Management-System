@@ -1,0 +1,29 @@
+.comp-header {
+    margin-bottom: 40px;
+}
+.tool-features-list {
+    display:flex;
+    flex-direction:row;
+    
+    .feature {
+        border-radius:8px;
+        display: flex;
+        flex-wrap: nowrap;
+        padding-right: 30px;
+        margin:10px;
+        max-width: 30vw;
+        border: 1px solid #b1b1b7;
+
+        div{
+            img{
+                width:160px;
+                border-radius:8px;
+            }
+
+            &#feature-content {
+                margin-left: 14px;
+            }
+        }
+    }
+}
+

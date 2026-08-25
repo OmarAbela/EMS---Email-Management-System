@@ -1,0 +1,102 @@
+footer {
+    background:#2D2D2D;
+    padding-top: 100px;
+    
+    .footer-columns {
+        display:flex;
+        flex-direction: row;
+        padding-bottom: 50px;
+        align-items: flex-start;
+        justify-content: flex-start;
+    }
+    
+    #foot-col-1 {
+        flex:30%;
+        padding-right:30px;
+        margin-top: 30px;
+        
+        .foot-brand {
+            display:flex;
+            flex-wrap: nowrap;
+            align-items: center;
+            
+            img {
+                width:200px;
+                padding-right:16px;
+                border-right:1px solid #1f1f1f;
+            }
+            
+            p {
+                font-size:18px;
+                padding:0 0 0 16px;
+                
+            }
+        }
+        
+        p {
+            color:#747474;
+        }
+        
+        .foot-brand-brief {
+            p {
+                line-height:1.8em;
+                font-size: 18px;
+                margin:30px 0;
+            }
+        }
+        
+        .foot-cta {
+            padding:40px 0;
+            
+            a {
+                font-size:18px;
+                background: #000000;
+                vertical-align: middle;
+            }
+        }
+    }
+    
+    .footer-links {
+        flex:70%;
+        display:flex;
+        flex-wrap: nowrap;
+        padding-left:30px;
+        
+        div {
+            width:33.3%;
+        }
+        
+        h5 {
+            font-size:20px;
+            font-weight: 300;
+            color:#ffffff;
+            margin-top:0;
+                
+        }
+        
+        ul {
+            list-style: none;
+            padding: 5px;
+            line-height: 2.6em;
+            
+            li {
+                a{
+                    color: #A6A6A6;
+                    font-size: 18px;
+                    transition: color .14s ease-out;
+                    
+                    &:hover {
+                        color:#ffffff;
+                    }
+                }
+            }
+        }
+    }
+    
+    .footer-bottom {
+        background:#222121;
+        color:#7B7A7A;
+        padding:30px 3vw;
+        text-align: center;
+    }
+}

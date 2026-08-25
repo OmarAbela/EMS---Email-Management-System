@@ -1,0 +1,41 @@
+.comp-5 {
+    display:flex;
+    flex-direction: row;
+    
+    div {
+    }
+    
+    .toc {
+        flex:25%;
+        border-right:1px solid #dbdbde;
+        
+        h2 {
+            padding-right:20px;
+        }
+        
+        .toc-item {
+            a {
+                font-size: 20px;
+                padding: 8px 0;
+                padding-right: 20px;
+                display: block;
+                color:#85858c;
+                transition: all .14s ease-out;
+                
+                &:hover {
+                    color:#008cfb;
+                }
+            }
+            
+        }
+    }
+    
+    .mailvise-doc {
+        padding-left:30px;
+        flex: 75%;
+        
+        & > div {
+            display:none;
+        }
+    }
+}

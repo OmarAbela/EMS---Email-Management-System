@@ -1,0 +1,64 @@
+.home-page {
+    .top-banner {
+        background: #282929;
+        text-align: center;
+        position: fixed;
+        top:0;
+        left:0;
+        right:0;
+        color: white;
+        padding: 10px;
+        font-size: 14px;
+        z-index:100;
+        a {
+            color: #ffae00;
+        }
+    }
+    header {
+        font-family: 'Gabarito', cursive;
+        margin-top:50px;
+    	min-height: 100px;
+        background-color: #fff;
+        display: flex;
+        flex-direction:row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 3vw;
+
+
+    	.ems-logo {
+            img {
+                width:180px;
+            }
+            span, img {
+                vertical-align: middle;
+            }
+    	}
+
+    	.ems-menu {
+    		color: #fff;
+		    width: 190px;
+		    font-size: 12px;
+		    padding-top: 8px;
+            display: flex;
+            flex-wrap: nowrap;
+            justify-content: space-between;
+            align-items: center;
+            flex-grow: 0.2;
+            max-width: 550px;
+
+    		a {
+    			color: #2d3032;
+                text-transform: uppercase;
+    			cursor: pointer !important;
+    			transition: all .1s linear;
+    			-webkit-transition: all .1s linear;
+    			-moz-transition: all .1s linear;
+
+    			&:hover {
+    				color:#008cfb;
+    			}
+    		}
+    	}
+	}
+}

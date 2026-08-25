@@ -1,0 +1,2051 @@
+<html xmlns="http://www.w3.org/1999/xhtml" ng-app="email">
+  <head>
+    <title></title>
+    <meta charset="utf-8" http-equiv="Content-Type" />
+    <link href="https://fonts.googleapis.com/css?family=Grand+Hotel" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" type="text/css" href="css/global.min.css">
+    <link href="//cdnjs.cloudflare.com/ajax/libs/font-awesome/4.0.3/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+    <link href='https://cdnjs.cloudflare.com/ajax/libs/froala-editor/2.4.0/css/froala_editor.min.css' rel='stylesheet' type='text/css' />
+    <link href='https://cdnjs.cloudflare.com/ajax/libs/froala-editor/2.4.0/css/froala_style.min.css' rel='stylesheet' type='text/css' />
+    <script src="https://use.fontawesome.com/871cd71e57.js"></script>
+    <style type="text/css">
+        body {
+          font-family: 'Lato', sans-serif !important;
+        }
+
+       /* table {
+          border:1px dashed #5f5f5f;
+        }
+
+        tr {
+          border:1px dotted #b9b9b9;
+        }
+
+        td {
+          border:1px dotted #bfbfbf;
+        }*/
+
+        table {
+          font-family: 'Lato', sans-serif !important;
+          table-layout: fixed !important;
+        }
+
+        .icon {
+          font-family: 'Open Sans',Helvetica,Arial,sans-serif!important;
+          font-weight:700;
+          font-size:18px;
+          margin:8px;
+          color:#fff;
+          border-radius: 50px;
+          cursor:pointer;
+        }
+
+        .fb {
+            background: #3b5998;
+        }
+
+        .fb:hover {
+            background:#203767;
+        }
+
+        .tw {
+          background:#1da1f2;
+        }
+
+        .tw:hover {
+          background:#097ec5;
+        }
+
+        .go {
+          background:#df554a;
+          font-size: 14px;
+          padding: 7px 6px;
+        }
+
+        .go:hover {
+          background:#bd2f24;
+        }
+
+        .in {
+          background:#007ab5;
+          font-size: 16px;
+          padding: 6.5px 8px;
+        }
+
+        .in:hover {
+          background:#005077
+        }
+
+        /*        .btn-dark:hover {
+          background:#a73c46 !important;
+        }*/
+
+        .btn-light:hover {
+          background:#e6e6e6 !important;
+        }
+
+        .dark-link:hover span {
+          color: #a73c46 !important;
+        }
+
+        h2 {
+          margin: 0;
+        }
+        a.about font:hover, a.service font:hover, a.contact font:hover {
+          color: #000000 !important;
+        }
+
+        .top-links h2{
+          font-weight: 100 !important;
+          color: #555555;
+        }
+
+        .footer-link:hover {
+          text-decoration: underline !important;
+        }
+
+        .footer-link:hover span {
+          color:#404040 !important;
+        }
+
+        .facebook:hover font {
+          color:#3b5998;
+        }
+
+        .twitter:hover font {
+          color:#1da1f2;
+        }
+
+        .google:hover font {
+          color:#dd4d40;
+        }
+
+        .linkedin:hover font {
+          color:#007bb6;
+        }
+
+        .email-wrapper {
+          width:70%;
+          display: inline-block;
+        }
+
+        @media screen and (max-width:620px){
+          #two-col-img {
+            width: 100%!important;
+          }
+          .textCenter {
+            text-align:center!important;
+          }
+          .section-wrapper {
+            width:100% !important;
+          }
+
+          .thumb_wrapper {
+            width: 100%;
+            text-align: center;
+          }
+
+          .thumb_wrapper img {
+            width: 64% !important;
+          }
+
+          .main_wrapper {
+            width: 100%;
+          }
+
+          .letter_content, .action_content, .help_content, .credentials_content, .banner {
+            width:95% !important;
+          }
+
+          #banner {
+            width: 100%;
+          }
+
+          .CTA_btn {
+            width: 60%;
+          }
+
+          .payments {
+            width: 98% !important;
+          }
+          .logo {
+            width: 150px;
+          }
+        }
+
+        @media screen and (max-width:430px){
+          .thumb_wrapper img {
+            width: 85% !important;
+          }
+
+          .CTA_btn {
+            width: 85%;
+          }
+        }
+
+        @media only screen and (max-width: 640px) {
+            /*.game {
+                border: none!important;
+                box-shadow: none!important;
+                padding-bottom: 20px;
+            }*/
+
+            .btn-dark, .btn-dark-wrapper {
+                width: 212px !important;
+            }
+
+            .newgames {
+                background-color: #0089ff!important;
+            }
+            .deviceWidth {
+                width: 440px !important;
+                padding: 0;
+            }
+
+            .deviceWidth.posterMobile {
+                width: 476px !important;
+            }
+
+            .hideForMobile {
+                display: none !important;
+            }
+            .removePaddingForMobile {
+                padding: 0 !important;
+            }
+            .navPaddingForMobile {
+                padding: 20px !important;
+            }
+            .titlePaddingForMobile {
+                padding: 15px 20px 0 20px !important;
+            }
+            .textPaddingForMobile {
+                padding: 15px 20px 15px 20px !important;
+            }
+            .logo {
+                margin-left: auto;
+                margin-right: auto;
+                width: 217px!important;
+            }
+            .icon {
+                padding-right: 10px!important;
+            }
+            .firstthreeGames {
+                padding-bottom: 0px!important;
+            }
+            .icon-mga,
+            .icon-gpwa,
+            .icon-18,
+            .icon-youtube,
+            .icon-facebook {
+                margin-left: auto;
+                margin-right: auto;
+            }
+            .footerTextTitle {
+                padding-top: 30px!important;
+            }
+
+            .deviceWidth.socilaIcons {
+                width: 40px !important; 
+            }
+
+            .deviceWidth.licenses {
+                width: 74px !important;
+            }
+
+            .game {
+                width: 100% !important;
+            }
+
+            .vert-space, .horiz-space {
+                padding:0!important;
+            }
+
+            .games_list {
+                width:100%!important;
+            }
+
+
+        }
+        
+        @media only screen and (max-width: 479px) {
+            .newgames {
+                background-color: #0089ff!important;
+            }
+            ul,
+            ol {
+                padding-left: 20px
+            }
+            .deviceWidth {
+                width: 350px !important;
+                padding: 0;
+            }
+            .deviceWidth.posterMobile {
+                width: 379px !important;
+            }
+            .hideForMobile {
+                display: none !important;
+            }
+            .removePaddingForMobile {
+                padding: 0 !important;
+            }
+            .navPaddingForMobile {
+                padding: 20px !important;
+            }
+            .titlePaddingForMobile {
+                padding: 15px 20px 0 20px !important;
+            }
+            .textPaddingForMobile {
+                padding: 15px 20px 15px 20px !important;
+            }
+            .greyBg {
+                background-color: #ffffff!important;
+            }
+            .button2outer,
+            .button2 {
+                width: 230px!important;
+            }
+            .logo {
+                margin-left: auto;
+                margin-right: auto;
+                width: 150px!important;
+            }
+            .topText,
+            .heading,
+            .title {
+                text-align: left!important;
+            }
+            .icon-mga,
+            .icon-gpwa,
+            .icon-18,
+            .icon-youtube,
+            .icon-facebook {
+                margin-left: auto;
+                margin-right: auto;
+            }
+            .icon-18,
+            .icon-youtube,
+            .icon-facebook {
+                width: 40px;
+            }
+            .footerTextTitle {
+                padding-top: 30px!important;
+            }
+        }
+        
+        @media screen and (max-width: 800px) {
+            table[class="responsive-quote"] {
+                width: 100% !important;
+                height: auto !important;
+                margin: 8px 0 !important;
+                display: block !important;
+            }
+        }
+
+        @media only screen and (max-width: 368px) {
+            .deviceWidth {
+                width: 265px !important;
+            }
+
+            h6 {
+                font-size: 18px !important;
+            }
+
+            h3 {
+                font-size: 13px;
+            }
+
+            .btn-dark, .btn-dark-wrapper {
+                width: 150px !important;
+            }
+
+            a.btn-dark {
+                font-size:20px !important;
+            }
+
+            .footerText {
+                font-size:11px !important;
+            }
+
+            .footer-links {
+                font-size:10px!important;
+            }
+
+            .deviceWidth.logo {
+                width:150px !important;
+            }
+        }
+    </style>
+    <script type="text/javascript" src="data/template.js"></script>
+    <script type="text/javascript" src="js/jquery-3.1.1.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+    <script type="text/javascript" src="js/custom.js"></script>
+    <script type="text/javascript" src="js/angular.min.js"></script>
+    <script type="text/javascript" src="js/cms.js"></script>
+
+  </head>
+
+  <body style="padding:0; margin:0;background-color:#f1f1f1;" ng-controller="AppController as vm" onload="loadCookie()">
+
+  <!-- quasar assets -->
+  <div class="assets-wrapper">
+      <div class="menu">
+          <div class="ems-logo">
+              <img data-brackets-id="13496" src="./assets/icons/ems-icon-blue.png" alt="EMS" title="EMS">
+          </div>
+
+          <div class="properties">
+            <div class="option">
+            </div>  
+          </div>
+      </div>
+
+      <div class="thumbs-list">
+          <div class="top-properties">
+              <div class="left-props">
+                  <div class="list-type-stack"></div>
+                  <div class="list-type-accord"></div>
+              </div>
+
+              <div class="right-props">
+                  <div class="search-wrapper">
+                      <div class="search-button"></div>
+                      <input type="search" name="search" placeholder="Search by name">
+                  </div>
+                  <div class="filter-provider">
+                      <span id="setProvider">All Providers</span>
+
+                      <div class="lang-list">
+                          <span>Green Tube</span>
+                          <span>NETENT</span>
+                          <span>EGT</span>
+                          <span>Oryx</span>
+                          <span>Gamomat</span>
+                      </div>
+                  </div>
+                  <div class="filter-lang">
+                      <span id="setLang">EN</span>
+
+                      <div class="lang-list">
+                          <span>EN</span>
+                          <span>DE</span>
+                          <span>SE</span>
+                          <span>FI</span>
+                          <span>RU</span>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </div>
+  
+
+  <!-- tour -->
+  <div class="tourParentWrapper">
+      <div class="instructor">
+          <div id="instruc-content" class="instruc-1 arrow-bottom">Start here. Select the email template you want before starting to build your email. This image shows you how will your campaign potentially look.</div>
+      </div>
+      <div id="focusBubble" class="zoomer-1">
+          <img id="fig-1" src="./assets/imgs/instructor/fig-1.png">
+      </div>
+
+      <button class="next">Getting Familiar With EMS Modules</button>
+  </div>
+  <!-- end tour -->
+
+
+    <a class="doc" href="http://crm.ovocasino.com/system/EMS-OVO/documentation.html">i</a>
+    <!-- <a class="tourTake">Take a quick tour</a> -->
+    <!-- prefeillers -->
+    <div class="pre_wrapper"  ng-controller="componentController as comp">
+      <span class="active_menu"></span>
+
+      <div class="text_symbols_wrapper">
+        <span class="txt_sym_link" title="text symbols"></span>
+
+        <h3>Text Symbols</h3>
+        <div class="symbols">
+          <span title="text symbols"></span>
+          <div class="symbol_class">
+            <h4>Currencies</h4>
+            <span title="euro">&euro;</span>
+            <span title="dollar">&dollar;</span>
+            <span title="cent">&cent;</span>
+            <span title="pound">&pound;</span>
+            <span title="currency">&curren;</span>
+            <span title="Russian currency">&#8381;</span>
+            <span title="Swedish currency">&#8365;</span>
+          </div>
+
+          <div class="symbol_class">
+            <h4>Miscellaneuos</h4>
+            <span>⌚</span>
+            <span>⌛</span>
+            <span>⏩</span>
+            <span>⏪</span>
+            <span>⏫</span>
+            <span>⏬</span>
+            <span>⏰</span>
+            <span>⏱</span>
+            <span>⏲</span>
+            <span>⏳</span>
+            <span>⏴</span>
+            <span>⏵</span>
+            <span>⏶</span>
+            <span>⏷</span>
+            <span>⏸</span>
+            <span>⓿</span>
+            <span>⓫</span>
+            <span>⓬</span>
+            <span>⓭</span>
+            <span>⓮</span>
+            <span>⓯</span>
+            <span>⓰</span>
+            <span>⓱</span>
+            <span>⓲</span>
+            <span>⓳</span>
+            <span>⓴</span>
+            <span>⓿</span>
+            <span>☊</span>
+            <span>☃</span>
+            <span>☁</span>
+            <span>☀</span>
+            <span>★</span>
+            <span>☆</span>
+            <span>☎</span>
+            <span>☏</span>
+            <span>☔</span>
+            <span>☕</span>
+            <span>☗</span>
+            <span>☖</span>
+            <span>☘</span>
+            <span>☙</span>
+            <span>☚</span>
+            <span>☛</span>
+            <span>☜</span>
+            <span>☞</span>
+            <span>☟</span>
+            <span>☠</span>
+            <span>☤</span>
+            <span>☮</span>
+            <span>☯</span>
+            <span>☸</span>
+            <span>☺</span>
+            <span>☻</span>
+            <span>☼</span>
+            <span>☽</span>
+            <span>☾</span>
+            <span>♔</span>
+            <span>♕</span>
+            <span>♖</span>
+            <span>♗</span>
+            <span>♘</span>
+            <span>♚</span>
+            <span>♛</span>
+            <span>♝</span>
+            <span>♞</span>
+            <span>♡</span>
+            <span>♢</span>
+            <span>♣</span>
+            <span>♠</span>
+            <span>♤</span>
+            <span>♥</span>
+            <span>♦</span>
+            <span>♧</span>
+            <span>♩</span>
+            <span>♪</span>
+            <span>♫</span>
+            <span>♬</span>
+            <span>♻</span>
+            <span>⚀</span>
+            <span>⚁</span>
+            <span>⚂</span>
+            <span>⚃</span>
+            <span>⚄</span>
+            <span>⚅</span>
+            <span>⚐</span>
+            <span>⚑</span>
+            <span>⚒</span>
+            <span>⚓</span>
+            <span>⚔</span>
+            <span>⚖</span>
+            <span>⚝</span>
+            <span>⚽</span>
+            <span>⚾</span>
+            <span>⛄</span>
+            <span>⛅</span>
+            <span>⛇</span>
+            <span>✈</span>
+            <span>✉</span>
+            <span>✂</span>
+            <span>⛲</span>
+            <span>⛪</span>
+            <span>❤</span>
+            <span>⛱</span>
+            <span>✶</span>
+            <span>❀</span>
+            <span>⭐</span>
+            <span>Ꙭ</span>
+            <span>ꙭ</span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span>🂡</span>
+            <span>🂢</span>
+            <span>🂣</span>
+            <span>🂤</span>
+            <span>🂥</span>
+            <span>🂦</span>
+            <span>🂧</span>
+            <span>🃏</span>
+            <span>🅐</span>
+            <span>🅑</span>
+            <span>🅒</span>
+            <span>🅓</span>
+            <span>🅔</span>
+            <span>🅕</span>
+            <span>🅖</span>
+            <span>🅗</span>
+            <span>🅘</span>
+            <span>🅙</span>
+            <span>🅚</span>
+            <span>🅛</span>
+            <span>🅜</span>
+            <span>🅝</span>
+            <span>🅞</span>
+            <span>🅟</span>
+            <span>🅠</span>
+            <span>🅡</span>
+            <span>🅢</span>
+            <span>🅣</span>
+            <span>🅤</span>
+            <span>🅥</span>
+            <span>🅦</span>
+            <span>🅧</span>
+            <span>🅨</span>
+            <span>🅩</span>
+            <span>🇦</span>
+            <span>🇧</span>
+            <span>🇨</span>
+            <span>🇩</span>
+            <span>🇪</span>
+            <span>🇫</span>
+            <span>🇬</span>
+            <span>🇭</span>
+            <span>🇮</span>
+            <span>🇯</span>
+            <span>🇰</span>
+            <span>🇱</span>
+            <span>🇲</span>
+            <span>🇳</span>
+            <span>🇴</span>
+            <span>🇵</span>
+            <span>🇶</span>
+            <span>🇷</span>
+            <span>🇸</span>
+            <span>🇹</span>
+            <span>🇺</span>
+            <span>🇻</span>
+            <span>🇼</span>
+            <span>🇽</span>
+            <span>🇾</span>
+            <span>🇿</span>
+            <span>🅰</span>
+            <span>🅱</span>
+            <span>🅲</span>
+            <span>🅳</span>
+            <span>🅴</span>
+            <span>🅵</span>
+            <span>🅶</span>
+            <span>🅷</span>
+            <span>🅸</span>
+            <span>🅹</span>
+            <span>🅺</span>
+            <span>🅻</span>
+            <span>🅼</span>
+            <span>🅽</span>
+            <span>🅾</span>
+            <span>🅿</span>
+            <span>🆀</span>
+            <span>🆁</span>
+            <span>🆂</span>
+            <span>🆃</span>
+            <span>🆄</span>
+            <span>🆅</span>
+            <span>🆆</span>
+            <span>🆇</span>
+            <span>🆈</span>
+            <span>🆉</span>
+            <span>🆊</span>
+            <span>🆋</span>
+            <span>🆌</span>
+            <span>🆍</span>
+            <span>🆎</span>
+            <span>🆏</span>
+            <span>🆐</span>
+            <span>🆑</span>
+            <span>🆒</span>
+            <span>🆓</span>
+            <span>🆔</span>
+            <span>🆕</span>
+            <span>🆖</span>
+            <span>🆗</span>
+            <span>🆘</span>
+            <span>🆙</span>
+            <span>🆚</span>
+          </div>
+
+          <div class="symbol_class">
+            <h4 id="emoji_link_title">More Text Symbols</h4>
+            <a id="emoji_link" href="https://www.google.com.mt/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=emoji+text+symbols&*" target="_blank">Click here for more text symbols</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="title">
+        <span class="menu-title">Saved Components</span>
+        <span class="small-subtitle">Reused components such as footer licenses and support can be found here by language.</span>
+      </div>
+
+      <div class="scrolling-wrapper">
+
+        <div class="social panel">
+            <h2 class="components_title">Social</h2>
+            <div class="filled-component" id="W" ng-click="appendSavedComp('W')">
+              <span>All Social Links</span>
+            </div>
+        </div>
+
+        <div class="assets panel">
+            <h2 class="components_title">Assets</h2>
+            <div class="filled-component" id="logo-col">
+              <span>Quasar Logo</span>
+              <span class="lang">colored</span>
+            </div>
+
+            <div class="filled-component" id="logo-white">
+              <span>Quasar Logo</span>
+              <span class="lang">white</span>
+            </div>
+
+            <div class="filled-component" id="logo-aff-col">
+              <span>Quasar Affiliates</span>
+              <span class="lang">colored</span>
+            </div>
+
+            <div class="filled-component" id="logo-aff-white">
+              <span>Quasar Affiliates</span>
+              <span class="lang">white</span>
+            </div>
+            <div class="filled-component" id="home-en">
+              <span>Home</span>
+              <span class="lang">EN</span>
+            </div>
+            <div class="filled-component" id="home-de">
+              <span>Home</span>
+              <span class="lang">DE</span>
+            </div>
+
+            <div class="filled-component" id="home-se">
+              <span>Home</span>
+              <span class="lang">SE</span>
+            </div>
+
+            <div class="filled-component" id="home-ru">
+              <span>Home</span>
+              <span class="lang">RU</span>
+            </div>
+
+            <div class="filled-component" id="home-fi">
+              <span>Home</span>
+              <span class="lang">FI</span>
+            </div>
+
+            <div class="filled-component" id="cashier">
+              <span>Cashier</span>
+            </div>
+        </div>
+
+        <div class="palette panel">
+            <h2 class="components_title">Color Palette</h2>
+            <span id="dark-grey" class="color dark_grey" title="H1, H2, H4, H6 (#595959)"></span>
+            <span id="grey" class="color grey" title="H3, H5, Paragraphs & social Media Icons (#959595)"></span>
+            <span id="white" class="color white" title="Module Background (#ffffff)"></span>
+            <span id="light-grey" class="color light-grey" title="Mailer Background (#ececec)"></span>
+            <span id="dim-grey" class="color dim-grey" title="Separators (#cccccc)"></span>
+            <span id="blue" class="color blue" title="Highlighted Content (#008dfb)"></span>
+            <span id="blue-sky" class="color blue-sky" title="Links (#38a8ff)"></span>
+        </div>
+
+        <br><br>
+        <div class="palette panel">
+            <h2 class="components_title">EGT Games</h2>
+            <div class="img-wrapper" title="40 BURNING HOT">
+                <img class="game_sm_thumb" src="./assets/imgs/EGT/thumb1.jpg">
+                <span class="game-options" id="thumblink1"><span id="source1" class="source" title="Image Source"></span><span title="Game Page Link" class="link" id="link1"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="40 LUCKY KING">
+                <img class="game_sm_thumb" src="./assets/imgs/EGT/thumb2.jpg">
+                <span class="game-options" id="thumblink2"><span class="source" id="source2" title="Image Source"></span><span title="Game Page Link" class="link" id="link2"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="40 SUPER HOT">
+                <img class="game_sm_thumb" src="./assets/imgs/EGT/thumb3.jpg">
+                <span class="game-options" id="thumblink3"><span class="source" id="source3" title="Image Source"></span><span title="Game Page Link" class="link" id="link3"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="ALMIGHTY RAMSES II">
+                <img class="game_sm_thumb" src="./assets/imgs/EGT/thumb4.jpg">
+                <span class="game-options" id="thumblink4"><span class="source" id="source4" title="Image Source"></span><span title="Game Page Link" class="link" id="link4"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="OLYMPUS GLORY">
+                <img class="game_sm_thumb" src="./assets/imgs/EGT/thumb5.jpg">
+                <span class="game-options" id="thumblink5"><span class="source" id="source5" title="Image Source"></span><span title="Game Page Link" class="link" id="link5"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="SHINING CROWN">
+                <img class="game_sm_thumb" src="./assets/imgs/EGT/thumb6.jpg">
+                <span class="game-options" id="thumblink6"><span class="source" id="source6" title="Image Source"></span><span title="Game Page Link" class="link" id="link6"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="AGE OF TROY">
+                <img class="game_sm_thumb" src="./assets/imgs/EGT/thumb7.jpg">
+                <span class="game-options" id="thmbUrl1"><span class="source" id="src1" title="Image Source"></span><span title="Game Page Link" class="link" id="url1"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="AMAZONS' BATTLE">
+                <img class="game_sm_thumb" src="./assets/imgs/EGT/thumb8.jpg">
+                <span class="game-options" id="thmbUrl2"><span class="source" id="src2" title="Image Source"></span><span title="Game Page Link" class="link" id="url2"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="AZTEC GLORY">
+                <img class="game_sm_thumb" src="./assets/imgs/EGT/thumb9.jpg">
+                <span class="game-options" id="thmbUrl3"><span class="source" id="src3" title="Image Source"></span><span title="Game Page Link" class="link" id="url3"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="BOOK OF MAGIC">
+                <img class="game_sm_thumb" src="./assets/imgs/EGT/thumb10.jpg">
+                <span class="game-options" id="thmbUrl4"><span class="source" id="src4" title="Image Source"></span><span title="Game Page Link" class="link" id="url4"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="DRAGON HOT">
+                <img class="game_sm_thumb" src="./assets/imgs/EGT/thumb11.jpg">
+                <span class="game-options" id="thmbUrl5"><span class="source" id="src5" title="Image Source"></span><span title="Game Page Link" class="link" id="url5"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="GRACE OF CLEOPATRA">
+                <img class="game_sm_thumb" src="./assets/imgs/EGT/thumb12.jpg">
+                <span class="game-options" id="thmbUrl6"><span class="source" id="src6" title="Image Source"></span><span title="Game Page Link" class="link" id="url6"></span></span>
+            </div>
+        </div>
+
+        <br><br>
+        <div class="palette panel" title="AMAZONS DIAMONDS">
+            <h2 class="components_title">GT Games</h2>
+            <div class="img-wrapper">
+                <img class="game_sm_thumb" src="./assets/imgs/gt/thumb1.jpg">
+                <span class="game-options" id="thumblink1"><span class="source" id="source7" title="Image Source"></span><span title="Game Page Link" class="link" id="link7"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="PHARAOH'S RING">
+                <img class="game_sm_thumb" src="./assets/imgs/gt/thumb2.jpg">
+                <span class="game-options" id="thumblink2"><span class="source" id="source8" title="Image Source"></span><span title="Game Page Link" class="link" id="link8"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="BOOK OF RA CLASSIC">
+                <img class="game_sm_thumb" src="./assets/imgs/gt/thumb3.jpg">
+                <span class="game-options" id="thumblink3"><span class="source" id="source9" title="Image Source"></span><span title="Game Page Link" class="link" id="link9"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="DOLPHIN'S PEARL DELUXE">
+                <img class="game_sm_thumb" src="./assets/imgs/gt/thumb4.jpg">
+                <span class="game-options" id="thumblink4"><span class="source" id="source10" title="Image Source"></span><span title="Game Page Link" class="link" id="link10"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="Rumpel Wildspins">
+                <img class="game_sm_thumb" src="./assets/imgs/gt/thumb5.jpg">
+                <span class="game-options" id="thumblink5"><span class="source" id="source11" title="Image Source"></span><span title="Game Page Link" class="link" id="link11"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="RANDOM RUNNER">
+                <img class="game_sm_thumb" src="./assets/imgs/gt/thumb6.jpg">
+                <span class="game-options" id="thumblink6"><span class="source" id="source12" title="Image Source"></span><span title="Game Page Link" class="link" id="link12"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="CRAZY BRIDS">
+                <img class="game_sm_thumb" src="./assets/imgs/gt/thumb7.jpg">
+                <span class="game-options" id="thmbUrl7"><span class="source" id="src7" title="Image Source"></span><span title="Game Page Link" class="link" id="url7"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="DYNASTY OF RA">
+                <img class="game_sm_thumb" src="./assets/imgs/gt/thumb8.jpg">
+                <span class="game-options" id="thmbUrl9"><span class="source" id="src8" title="Image Source"></span><span title="Game Page Link" class="link" id="url8"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="EMPIRE V">
+                <img class="game_sm_thumb" src="./assets/imgs/gt/thumb9.jpg">
+                <span class="game-options" id="thmbUrl9"><span class="source" id="src9" title="Image Source"></span><span title="Game Page Link" class="link" id="url9"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="GOLDEN ARK">
+                <img class="game_sm_thumb" src="./assets/imgs/gt/thumb10.jpg">
+                <span class="game-options" id="thmbUrl10"><span class="source" id="src10" title="Image Source"></span><span title="Game Page Link" class="link" id="url10"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="KATANA">
+                <img class="game_sm_thumb" src="./assets/imgs/gt/thumb11.jpg">
+                <span class="game-options" id="thmbUrl11"><span class="source" id="src11" title="Image Source"></span><span title="Game Page Link" class="link" id="url11"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="DJ HARDWELL">
+                <img class="game_sm_thumb" src="./assets/imgs/gt/thumb12.jpg">
+                <span class="game-options" id="thmbUrl12"><span class="source" id="src12" title="Image Source"></span><span title="Game Page Link" class="link" id="url2"></span></span>
+            </div>
+        </div>
+
+        <br><br>
+        <div class="palette panel">
+            <h2 class="components_title">NETENT Games</h2>
+            <div class="img-wrapper" title="ALOHA CLUSTER PAYS">
+                <img class="game_sm_thumb" src="./assets/imgs/netent/thumb1.jpg">
+                <span class="game-options" id="thumblink1"><span class="source" id="source13" title="Image Source"></span><span title="Game Page Link" class="link" id="link13"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="ARCHANGLES: SALVATION">
+                <img class="game_sm_thumb" src="./assets/imgs/netent/thumb2.jpg">
+                <span class="game-options" id="thumblink2"><span class="source" id="source14" title="Image Source"></span><span title="Game Page Link" class="link" id="link14"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="ELEMENTS">
+                <img class="game_sm_thumb" src="./assets/imgs/netent/thumb3.jpg">
+                <span class="game-options" id="thumblink3"><span class="source" id="source15" title="Image Source"></span><span title="Game Page Link" class="link" id="link15"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="HOTLINE">
+                <img class="game_sm_thumb" src="./assets/imgs/netent/thumb4.jpg">
+                <span class="game-options" id="thumblink4"><span class="source" id="source16" title="Image Source"></span><span title="Game Page Link" class="link" id="link16"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="Jack and the beanstalk">
+                <img class="game_sm_thumb" src="./assets/imgs/netent/thumb5.jpg">
+                <span class="game-options" id="thumblink5"><span class="source" id="source17" title="Image Source"></span><span title="Game Page Link" class="link" id="link17"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="MEGA FORTUNE">
+                <img class="game_sm_thumb" src="./assets/imgs/netent/thumb6.jpg">
+                <span class="game-options" id="thumblink6"><span class="source" id="source18" title="Image Source"></span><span title="Game Page Link" class="link" id="link18"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="ASGARDIAN STONES">
+                <img class="game_sm_thumb" src="./assets/imgs/netent/thumb7.jpg">
+                <span class="game-options" id="thmbUrl13"><span class="source" id="src13" title="Image Source"></span><span title="Game Page Link" class="link" id="url13"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="DEAD OR ALIVE">
+                <img class="game_sm_thumb" src="./assets/imgs/netent/thumb8.jpg">
+                <span class="game-options" id="thmbUrl14"><span class="source" id="src14" title="Image Source"></span><span title="Game Page Link" class="link" id="url14"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="FINN AND THE SWIRLY SPIN">
+                <img class="game_sm_thumb" src="./assets/imgs/netent/thumb9.jpg">
+                <span class="game-options" id="thmbUrl15"><span class="source" id="src15" title="Image Source"></span><span title="Game Page Link" class="link" id="url15"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="GUNS 'N' ROSES">
+                <img class="game_sm_thumb" src="./assets/imgs/netent/thumb10.jpg">
+                <span class="game-options" id="thmbUrl16"><span class="source" id="src16" title="Image Source"></span><span title="Game Page Link" class="link" id="url16"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="TWIN SPIN">
+                <img class="game_sm_thumb" src="./assets/imgs/netent/thumb11.jpg">
+                <span class="game-options" id="thmbUrl17"><span class="source" id="src17" title="Image Source"></span><span title="Game Page Link" class="link" id="url17"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="WARLORDS - CRYSTALS OF POWER">
+                <img class="game_sm_thumb" src="./assets/imgs/netent/thumb12.jpg">
+                <span class="game-options" id="thmbUrl18"><span class="source" id="src18" title="Image Source"></span><span title="Game Page Link" class="link" id="url18"></span></span>
+            </div>
+        </div>
+
+        <br><br>
+        <div class="palette panel">
+            <h2 class="components_title">Gamomat Games</h2>
+            <div class="img-wrapper" title="BOOKS & BULLS GDN">
+                <img class="game_sm_thumb" src="./assets/imgs/gamomat/thumb1.jpg">
+                <span class="game-options" id="thumblink1"><span class="source" id="source19" title="Image Source"></span><span title="Game Page Link" class="link" id="link19"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="FRUIT MANIA">
+                <img class="game_sm_thumb" src="./assets/imgs/gamomat/thumb2.jpg">
+                <span class="game-options" id="thumblink2"><span class="source" id="source20" title="Image Source"></span><span title="Game Page Link" class="link" id="link20"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="LAND OF HEROES GDN">
+                <img class="game_sm_thumb" src="./assets/imgs/gamomat/thumb3.jpg">
+                <span class="game-options" id="thumblink3"><span class="source" id="source21" title="Image Source"></span><span title="Game Page Link" class="link" id="link21"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="MIGHTY DRAGON">
+                <img class="game_sm_thumb" src="./assets/imgs/gamomat/thumb4.jpg">
+                <span class="game-options" id="thumblink4"><span class="source" id="source22" title="Image Source"></span><span title="Game Page Link" class="link" id="link22"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="RAMSES BOOK">
+                <img class="game_sm_thumb" src="./assets/imgs/gamomat/thumb5.jpg">
+                <span class="game-options" id="thumblink5"><span class="source" id="source23" title="Image Source"></span><span title="Game Page Link" class="link" id="link23"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="SAVANNA MOON">
+                <img class="game_sm_thumb" src="./assets/imgs/gamomat/thumb6.jpg">
+                <span class="game-options" id="thumblink6"><span class="source" id="source24" title="Image Source"></span><span title="Game Page Link" class="link" id="link24"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="BOOK OF THE AGES">
+                <img class="game_sm_thumb" src="./assets/imgs/gamomat/thumb7.jpg">
+                <span class="game-options" id="thmbUrl19"><span class="source" id="src19" title="Image Source"></span><span title="Game Page Link" class="link" id="url19"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="BOOK OF ROMEO AND JULIA">
+                <img class="game_sm_thumb" src="./assets/imgs/gamomat/thumb8.jpg">
+                <span class="game-options" id="thmbUrl20"><span class="source" id="src20" title="Image Source"></span><span title="Game Page Link" class="link" id="url20"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="CRYSTAL BALL GDN">
+                <img class="game_sm_thumb" src="./assets/imgs/gamomat/thumb9.jpg">
+                <span class="game-options" id="thmbUrl21"><span class="source" id="src21" title="Image Source"></span><span title="Game Page Link" class="link" id="url21"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="PHARAOH'S RICHES">
+                <img class="game_sm_thumb" src="./assets/imgs/gamomat/thumb10.jpg">
+                <span class="game-options" id="thmbUrl22"><span class="source" id="src22" title="Image Source"></span><span title="Game Page Link" class="link" id="url22"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="ROMAN LEGION">
+                <img class="game_sm_thumb" src="./assets/imgs/gamomat/thumb11.jpg">
+                <span class="game-options" id="thmbUrl23"><span class="source" id="src23" title="Image Source"></span><span title="Game Page Link" class="link" id="url23"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="TAKE 5">
+                <img class="game_sm_thumb" src="./assets/imgs/gamomat/thumb12.jpg">
+                <span class="game-options" id="thmbUrl24"><span class="source" id="src24" title="Image Source"></span><span title="Game Page Link" class="link" id="url24"></span></span>
+            </div>
+        </div>
+
+        <br><br>
+        <div class="palette panel">
+            <h2 class="components_title">Oryx Games</h2>
+            <div class="img-wrapper" title="ANACONDA EYE RAPIDS">
+                <img class="game_sm_thumb" src="./assets/imgs/oryx/thumb1.jpg">
+                <span class="game-options" id="thumblink1"><span class="source" id="source25" title="Image Source"></span><span title="Game Page Link" class="link" id="link25"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="BROKER BEAR BLAST">
+                <img class="game_sm_thumb" src="./assets/imgs/oryx/thumb2.jpg">
+                <span class="game-options" id="thumblink2"><span class="source" id="source26" title="Image Source"></span><span title="Game Page Link" class="link" id="link26"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="FAIRYTALE FOREST QUIK">
+                <img class="game_sm_thumb" src="./assets/imgs/oryx/thumb3.jpg">
+                <span class="game-options" id="thumblink3"><span class="source" id="source27" title="Image Source"></span><span title="Game Page Link" class="link" id="link27"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="MISSION ATLANTIS">
+                <img class="game_sm_thumb" src="./assets/imgs/oryx/thumb4.jpg">
+                <span class="game-options" id="thumblink4"><span class="source" id="source28" title="Image Source"></span><span title="Game Page Link" class="link" id="link28"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="QUICK SLINGER BAM BAM">
+                <img class="game_sm_thumb" src="./assets/imgs/oryx/thumb5.jpg">
+                <span class="game-options" id="thumblink5"><span class="source" id="source29" title="Image Source"></span><span title="Game Page Link" class="link" id="link29"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="WILD DOLPHINS">
+                <img class="game_sm_thumb" src="./assets/imgs/oryx/thumb6.jpg">
+                <span class="game-options" id="thumblink6"><span class="source" id="source30" title="Image Source"></span><span title="Game Page Link" class="link" id="link30"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="SWEET 'N' SOUR">
+                <img class="game_sm_thumb" src="./assets/imgs/oryx/thumb7.jpg">
+                <span class="game-options" id="thmbUrl25"><span class="source" id="src25" title="Image Source"></span><span title="Game Page Link" class="link" id="url25"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="GOLDEN 7 CLASSIC">
+                <img class="game_sm_thumb" src="./assets/imgs/oryx/thumb8.jpg">
+                <span class="game-options" id="thmbUrl26"><span class="source" id="src26" title="Image Source"></span><span title="Game Page Link" class="link" id="url26"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="GOLDEN DUNES">
+                <img class="game_sm_thumb" src="./assets/imgs/oryx/thumb9.jpg">
+                <span class="game-options" id="thmbUrl27"><span class="source" id="src27" title="Image Source"></span><span title="Game Page Link" class="link" id="url27"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="MUNDIAL FEVER">
+                <img class="game_sm_thumb" src="./assets/imgs/oryx/thumb10.jpg">
+                <span class="game-options" id="thmbUrl28"><span class="source" id="src28" title="Image Source"></span><span title="Game Page Link" class="link" id="url28"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="SCEPTRE OF CLEO">
+                <img class="game_sm_thumb" src="./assets/imgs/oryx/thumb11.jpg">
+                <span class="game-options" id="thmbUrl29"><span class="source" id="src29" title="Image Source"></span><span title="Game Page Link" class="link" id="url29"></span></span>
+            </div>
+        </div>
+
+        <br><br>
+        <div class="palette panel">
+            <h2 class="components_title">Kalamba Games</h2>
+            <div class="img-wrapper" title="DOUBLE JOKER">
+                <img class="game_sm_thumb" src="./assets/imgs/kalamba/thumb1.jpg">
+                <span class="game-options" id="thumblink1"><span class="source" id="source31" title="Image Source"></span><span title="Game Page Link" class="link" id="link31"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="DINO ODYSSEY">
+                <img class="game_sm_thumb" src="./assets/imgs/kalamba/thumb2.jpg">
+                <span class="game-options" id="thumblink2"><span class="source" id="source32" title="Image Source"></span><span title="Game Page Link" class="link" id="link32"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="FIRE EAGLE">
+                <img class="game_sm_thumb" src="./assets/imgs/kalamba/thumb3.jpg">
+                <span class="game-options" id="thumblink3"><span class="source" id="source33" title="Image Source"></span><span title="Game Page Link" class="link" id="link33"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="GOLDFIRE 7S">
+                <img class="game_sm_thumb" src="./assets/imgs/kalamba/thumb4.jpg">
+                <span class="game-options" id="thumblink4"><span class="source" id="source34" title="Image Source"></span><span title="Game Page Link" class="link" id="link34"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="TIGER CLAWS">
+                <img class="game_sm_thumb" src="./assets/imgs/kalamba/thumb5.jpg">
+                <span class="game-options" id="thumblink5"><span class="source" id="source35" title="Image Source"></span><span title="Game Page Link" class="link" id="link35"></span></span>
+            </div>
+
+            <div class="img-wrapper" title="TREE OF GOLD">
+                <img class="game_sm_thumb" src="./assets/imgs/kalamba/thumb6.jpg">
+                <span class="game-options" id="thumblink6"><span class="source" id="source36" title="Image Source"></span><span title="Game Page Link" class="link" id="link36"></span></span>
+            </div>
+        </div>
+        <br>
+    </div>
+
+    </div>
+    <!-- end prefillers -->
+
+    <div class="alert_copy">COPIED TO CLIPBOARD <small> (USE CTRL+V TO PASTE)</small></div>
+
+    <div id="moduleController" class="editor-wrapper" ng-controller="componentController as comp">
+
+        <div class="contentLoader">
+            <span class="cog"></span>
+            <div class="contentLoaderScroller">
+                <div class="parallelForm bannersList" id="B">
+                    <form>
+                        <input class="parallelValDE" type="text" name="DEbanner" placeholder="German Image 1">
+                        <input class="parallelValDE" type="text" name="DEbanner" placeholder="German Link 1">
+                        <input class="parallelValDE" type="text" name="DEbanner" placeholder="German Alt Text 1">
+                    </form>
+
+                    <form>
+                        <input class="parallelValSE" type="text" name="SEbanner" placeholder="Swedish Image 1">
+                        <input class="parallelValSE" type="text" name="SEbanner" placeholder="Swedish Link 1">
+                        <input class="parallelValSE" type="text" name="SEbanner" placeholder="Swedish Alt Text 1"> 
+                    </form>
+
+                    <form>
+                        <input class="parallelValFI" type="text" name="FIbanner" placeholder="Finnish Image 1">
+                        <input class="parallelValFI" type="text" name="FIbanner" placeholder="Finnish Link 1">
+                        <input class="parallelValFI" type="text" name="FIbanner" placeholder="Finnish Alt Text 1">
+                    </form>
+                    <br><br>
+                    <form>
+                        <input class="parallelValDE" type="text" name="DEbanner" placeholder="German Image 2">
+                        <input class="parallelValDE" type="text" name="DEbanner" placeholder="German Link 2">
+                        <input class="parallelValDE" type="text" name="DEbanner" placeholder="German Alt Text 2">
+                    </form>
+
+                    <form>
+                        <input class="parallelValSE" type="text" name="SEbanner" placeholder="Swedish Image 2">
+                        <input class="parallelValSE" type="text" name="SEbanner" placeholder="Swedish Link 2">
+                        <input class="parallelValSE" type="text" name="SEbanner" placeholder="Swedish Alt Text 2">
+                    </form>
+
+                    <form>
+                        <input class="parallelValFI" type="text" name="FIbanner" placeholder="Finnish Image 2">
+                        <input class="parallelValFI" type="text" name="FIbanner" placeholder="Finnish Link 2">
+                        <input class="parallelValFI" type="text" name="FIbanner" placeholder="Finnish Alt Text 2">
+                    </form>
+                </div>
+
+                <div class="parallelForm contentList" id="C">
+                    <form>
+                        <textarea class="parallelValDE" placeholder="German Content 1"></textarea>
+                        <textarea class="parallelValSE" placeholder="Swedish Content 1"></textarea>
+                        <textarea class="parallelValFI" placeholder="Finnish Content 1"></textarea>    
+                    </form>
+
+                    <form>
+                        <textarea class="parallelValDE" placeholder="German Content 2"></textarea>  
+                        <textarea class="parallelValSE" placeholder="Swedish Content 2"></textarea>
+                        <textarea class="parallelValFI" placeholder="Finnish Content 2"></textarea>   
+                    </form>
+
+                    <form>  
+                        <textarea class="parallelValDE" placeholder="German Content 3"></textarea>
+                        <textarea class="parallelValSE" placeholder="Swedish Content 3"></textarea>
+                        <textarea class="parallelValFI" placeholder="Finnish Content 3"></textarea>
+                    </form>
+                </div>
+
+                <div class="parallelForm ctaList" id="H">
+                    <form>
+                        <input class="parallelValDE" type="text" name="cta" placeholder="German CTA 1">
+                        <input class="parallelValDE" type="text" name="cta" placeholder="German Link 1">
+                    </form>
+
+                    <form>
+                        <input class="parallelValSE" type="text" name="cta" placeholder="Swedish CTA 1">
+                        <input class="parallelValSE" type="text" name="cta" placeholder="Swedish Link 1">
+                    </form>
+
+                    <form>
+                        <input class="parallelValFI" type="text" name="cta" placeholder="Finnish CTA 1">
+                        <input class="parallelValFI" type="text" name="cta" placeholder="Finnish Link 1">
+                    </form>
+
+                    <br><br>
+                    <form>
+                        <input class="parallelValDE" type="text" name="cta" placeholder="German CTA 2">
+                        <input class="parallelValDE" type="text" name="cta" placeholder="German Link 2">
+                    </form>
+
+                    <form>
+                        <input class="parallelValSE" type="text" name="cta" placeholder="Swedish CTA 2">
+                        <input class="parallelValSE" type="text" name="cta" placeholder="Swedish Link 2">
+                    </form>
+
+                    <form>
+                        <input class="parallelValFI" type="text" name="cta" placeholder="Finnish CTA 2">
+                        <input class="parallelValFI" type="text" name="cta" placeholder="Finnish Link 2">
+                    </form>
+                </div>
+
+                <div class="parallelForm thumbsList" id="K">
+                    <form>
+                        <input class="parallelValDE" type="text" name="Title" placeholder="German Title">
+                        <input class="parallelValSE" type="text" name="Title" placeholder="Swedish Title">
+                        <input class="parallelValFI" type="text" name="Title" placeholder="Finnish Title">
+                    </form>
+                    <br><br>
+                    <form>
+                        <span id='lockDE1' class="lockFIelds" title="Lock fields for quick editing"></span>
+                        <input class="parallelValDE lockDE1 qallut" type="text" name="lockDE1" placeholder="German Link 1">
+                        <input class="parallelValDE lockDE1" type="text" name="lockDE1" placeholder="German Link 2">
+                        <input class="parallelValDE lockDE1" type="text" name="lockDE1" placeholder="German Link 3">
+                        <input class="parallelValDE lockDE1" type="text" name="lockDE1" placeholder="German Link 4">
+                        <input class="parallelValDE lockDE1" type="text" name="lockDE1" placeholder="German Link 5">
+                        <input class="parallelValDE lockDE1" type="text" name="lockDE1" placeholder="German Link 6">
+                        <br><br>
+                        <input class="parallelValDE lockDE1" type="text" name="lockDE1" placeholder="German Extra Link 1">
+                        <input class="parallelValDE lockDE1"  type="text" name="lockDE1" placeholder="German Extra Link 2">
+                        <br><br><br>
+                        <span id='lockSE1' class="lockFIelds" title="Lock fields for quick editing"></span>
+                        <input class="parallelValSE lockSE1" type="text" name="lockSE1" placeholder="Swedish Link 1">
+                        <input class="parallelValSE lockSE1" type="text" name="lockSE1" placeholder="Swedish Link 2">
+                        <input class="parallelValSE lockSE1" type="text" name="lockSE1" placeholder="Swedish Link 3">
+                        <input class="parallelValSE lockSE1" type="text" name="lockSE1" placeholder="Swedish Link 4">
+                        <input class="parallelValSE lockSE1" type="text" name="lockSE1" placeholder="Swedish Link 5">
+                        <input class="parallelValSE lockSE1" type="text" name="lockSE1" placeholder="Swedish Link 6">
+                        <br><br>
+                        <input class="parallelValSE lockSE1" type="text" name="lockSE1" placeholder="Swedish Extra Link 1">
+                        <input class="parallelValSE lockSE1" type="text" name="lockSE1" placeholder="Swedish Extra Link 2">
+                        <br><br><br>
+                        <span id='lockFI1' class="lockFIelds" title="Lock fields for quick editing"></span>
+                        <input class="parallelValFI lockFI1" type="text" name="lockFI1" placeholder="Finnish Link 1">
+                        <input class="parallelValFI lockFI1" type="text" name="lockFI1" placeholder="Finnish Link 2">
+                        <input class="parallelValFI lockFI1" type="text" name="lockFI1" placeholder="Finnish Link 3">
+                        <input class="parallelValFI lockFI1" type="text" name="lockFI1" placeholder="Finnish Link 4">
+                        <input class="parallelValFI lockFI1" type="text" name="lockFI1" placeholder="Finnish Link 5">
+                        <input class="parallelValFI lockFI1" type="text" name="lockFI1" placeholder="Finnish Link 6">
+                        <br><br>
+                        <input class="parallelValFI lockFI1" type="text" name="lockFI1" placeholder="Finnish Extra Link 1">
+                        <input class="parallelValFI lockFI1" type="text" name="lockFI1" placeholder="Finnish Extra Link 2">
+                        <br><br>
+                    </form>
+                    <br><br>
+                    <form>
+                        <span id='lockDE2' class="lockFIelds" title="Lock fields for quick editing"></span>
+                        <input class="parallelValDE lockDE2" type="text" name="lockDE2" placeholder="German Image 1">
+                        <input class="parallelValDE lockDE2" type="text" name="lockDE2" placeholder="German Image 2">
+                        <input class="parallelValDE lockDE2" type="text" name="lockDE2" placeholder="German Image 3">
+                        <input class="parallelValDE lockDE2" type="text" name="lockDE2" placeholder="German Image 4">
+                        <input class="parallelValDE lockDE2" type="text" name="lockDE2" placeholder="German Image 5">
+                        <input class="parallelValDE lockDE2" type="text" name="lockDE2" placeholder="German Image 6">
+                        <br><br>
+                        <input class="parallelValDE lockDE2" type="text" name="lockDE2" placeholder="German Extra Image 1">
+                        <input class="parallelValDE lockDE2" type="text" name="lockDE2" placeholder="German Extra Image 2">
+                        <br><br><br>
+                        <span id='lockSE2' class="lockFIelds" title="Lock fields for quick editing"></span>
+                        <input class="parallelValSE lockSE2" type="text" name="lockSE2" placeholder="Swedish Image 1">
+                        <input class="parallelValSE lockSE2" type="text" name="lockSE2" placeholder="Swedish Image 2">
+                        <input class="parallelValSE lockSE2" type="text" name="lockSE2" placeholder="Swedish Image 3">
+                        <input class="parallelValSE lockSE2" type="text" name="lockSE2" placeholder="Swedish Image 4">
+                        <input class="parallelValSE lockSE2" type="text" name="lockSE2" placeholder="Swedish Image 5">
+                        <input class="parallelValSE lockSE2" type="text" name="lockSE2" placeholder="Swedish Image 6">
+                        <br><br>
+                        <input class="parallelValSE lockSE2" type="text" name="lockSE2" placeholder="Swedish Extra Image 1">
+                        <input class="parallelValSE lockSE2" type="text" name="lockSE2" placeholder="Swedish Extra Image 2">
+                        <br><br><br>
+                        <span id='lockFI2' class="lockFIelds" title="Lock fields for quick editing"></span>
+                        <input class="parallelValFI lockFI2" type="text" name="lockFI2" placeholder="Finnish Image 1">
+                        <input class="parallelValFI lockFI2" type="text" name="lockFI2" placeholder="Finnish Image 2">
+                        <input class="parallelValFI lockFI2" type="text" name="lockFI2" placeholder="Finnish Image 3">
+                        <input class="parallelValFI lockFI2" type="text" name="lockFI2" placeholder="Finnish Image 4">
+                        <input class="parallelValFI lockFI2" type="text" name="lockFI2" placeholder="Finnish Image 5">
+                        <input class="parallelValFI lockFI2" type="text" name="lockFI2" placeholder="Finnish Image 6">
+                        <br><br>
+                        <input class="parallelValFI lockFI2" type="text" name="lockFI2" placeholder="Finnish Extra Image 1">
+                        <input class="parallelValFI lockFI2" type="text" name="lockFI2" placeholder="Finnish Extra Image 2">
+                    </form>
+                </div>
+
+                <div class="parallelForm secondaryList" id="E">
+                    <form>
+                        <input class="parallelValDE" type="text" name="imageSrc" placeholder="German Image">
+                        <input class="parallelValSE" type="text" name="imageSrc" placeholder="Swedish Image">
+                        <input class="parallelValFI" type="text" name="imageSrc" placeholder="Finnish Image">
+                    </form>
+
+                    <form>
+                        <input class="parallelValDE" type="text" name="imgLink" placeholder="German Link">
+                        <input class="parallelValSE" type="text" name="imgLink" placeholder="Swedish Link">
+                        <input class="parallelValFI" type="text" name="imgLink" placeholder="Finnish Link">
+                    </form>
+
+                    <form>
+                        <input class="parallelValDE" type="text" name="imgAlt" placeholder="German Alt ">
+                        <input class="parallelValSE" type="text" name="imgAlt" placeholder="Swedish Alt ">
+                        <input class="parallelValFI" type="text" name="imgAlt" placeholder="Finnish Alt ">
+                    </form>
+
+                    <form>
+                        <textarea class="parallelValDE" placeholder="German Content"></textarea>
+                        <textarea class="parallelValSE" placeholder="Swedish Content"></textarea>
+                        <textarea class="parallelValFI" placeholder="Finnish Content"></textarea>
+                    </form>
+                </div>
+
+                <div class="parallelForm tandC" id="D">
+                    <form>
+                        <textarea class="parallelValDE" type="text" name="terms and conditions" placeholder="German T&Cs"></textarea>
+                        <textarea class="parallelValSE" type="text" name="terms and conditions" placeholder="Swedish T&Cs"></textarea>
+                        <textarea class="parallelValFI" type="text" name="terms and conditions" placeholder="Finnish T&Cs"></textarea>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+    
+      <div class="editor">
+        <header> 
+          <h2 class="test">Email Editor (EMS V.3.0)</h2>
+          <a href="http://crm.ovocasino.com/system/EMS-OVO/documentation.html">Help</a>
+        </header>
+
+        <div class="components">
+
+          <!-- TEMPLATE 1 -->
+          <div class="ds-comps modern-design" id="ds-1">
+            <h4>Select Components</h4>
+
+            <div class="header up-case thumb" id="A1" ng-click="appendComp($event)">
+              <span class="isSelected">0</span>
+              <p class="thumbnail" id="A1">header</p>
+            </div>
+
+            <div class="comp-thumbs">
+              <div class="thumb" id="{{thumb.id}}" ng-repeat="thumb in comp.component">
+                <span class="isSelected">0</span>
+                <img class="thumbnail" id="{{thumb.id}}" ng-src='{{thumb.src}}' ng-click='appendComp($event)'>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Load previous modules. Re-compiling last email user worked on -->
+        <div class="tempBtnWrapper"  ng-click = "appendAllModules($event)">
+            <div class="tempBtn">Load all previous modules...</div>
+        </div> 
+
+        <!-- EDITOR FORMS -->
+        <div class="form-wrapper">
+
+          <!--Ajax load of the form mapped to the clicked component-->
+          <div class="form" id="formA1">
+            <h4>MD-A1 Enter brand Identity</h4>
+            <form>
+              <div class="img">
+                <input class="track-val image-icon col-60" id="img-src-input" type="text" name="imagelink" ng-model="imgSrcA1">
+                <input class="randVal col-40" id="img-link" type="text" name="imgLink" placeholder="Link URL" ng-model="linkUrlA1">  
+                <input class="track-val col-100" type="text" name="imgLink" placeholder="Image Alt Text" ng-model="altTxtA1">
+              </div>
+            </form>
+          </div>
+
+          <div class="form" id="formB1">
+            <h4>MD-B1 Enter a banner</h4>
+            <form>
+              <div class="img">
+                <input class="track-val image-icon col-60" id="img-src-input" type="text" name="imagelink" ng-model="imgSrcB1">
+                <input class="track-val col-40 linkInput" id="img-link" type="text" name="imgLink" placeholder="image link" ng-model="imgLinkB1">
+                <input id="promo-seo" class="track-val col-100" type="text" name="title" placeholder="Image Alt Text" ng-model="altTxtB1">
+              </div>
+            </form>
+          </div>
+
+          <div class="form" id="formB2">
+            <h4>MD-B2 Enter a banner</h4>
+            <form>
+              <div class="img">
+                <input class="track-val image-icon col-60" id="img-src-input" type="text" name="imagelink" ng-model="imgSrcB2">
+                <input class="track-val col-40" id="img-link" type="text" name="imgLink" placeholder="image link" ng-model="imgLinkB2">
+                <input class="track-val col-100" type="text" name="title" placeholder="Image Alt Text" ng-model="altTxtB2">
+              </div>
+            </form>
+          </div>
+
+          <div class="form" id="formC1">
+            <h4>MD-C1 Enter your message</h4>
+            <div class="cta-custom">
+                <form>
+                    <input class="trackContentParams col-100" type="text" name="cpBg" placeholder="Module Background Color" ng-model="bgC1">
+                    <input class="trackContentParams col-mid" type="text" name="cpBg" placeholder="Module top space" ng-model="topPadC1">
+                    <input class="trackContentParams col-mid" type="text" name="cpBg" placeholder="Module bottom space" ng-model="botPadC1">
+                </form>
+            </div>
+            <form>
+              <div class="controls">
+                <input class="col-hex" type="text" id="col-pal-1" name="link">
+                <span class="add_col" id="1"></span>
+
+                <input class="text-link" type="text" id="text_link-1" name="link">
+                <span class="tool add_link" title="insert link" id="1"></span>
+
+                <span class="tool add_break" title="add line break" id="1"></span>
+                <div class="aligner_wrapper">
+                    <span class="tool aligner left" name="left" title="Left Align Module" id="1"></span>
+                    <span class="tool aligner center" name="center" title="Center Module" id="1"></span>
+                    <span class="tool aligner right" name="right" title="Right Align Module" id="1"></span>
+                </div>
+
+                <div class="fontSizes">
+                    <span class="add_pre" title="new paragraph" id="1"></span>
+                    <span class="add_h1" title="heading 1" id="1"></span>
+                    <span class="add_h2" title="heading 2" id="1"></span>
+                    <span class="add_h3" title="heading 3" id="1"></span>
+                    <span class="add_h4" title="heading 4" id="1"></span>
+                    <span class="add_sm" title="small text" id="1"></span>
+                </div>
+                
+              </div>
+              <textarea class="longArea" placeholder="Message..." ng-model="vm.contentC1" id="editor-1"></textarea>
+            </form>
+            
+            
+          </div>
+
+          <div class="form" id="formC2">
+            <h4>MD-C2 Enter Your Message</h4>
+            <div class="cta-custom">
+                <form>
+                    <input class="trackContentParams col-100" type="text" name="cpBg" placeholder="Module Background Color" ng-model="bgC2">
+                    <input class="trackContentParams col-mid" type="text" name="cpBg" placeholder="Module top space" ng-model="topPadC2">
+                    <input class="trackContentParams col-mid" type="text" name="cpBg" placeholder="Module bottom space" ng-model="botPadC2">
+                </form>
+            </div>
+            <form>
+              <div class="controls">
+                <input class="col-hex" type="text" id="col-pal-C23" name="link">
+                <span class="add_col" id="C23"></span>
+
+                <input class="text-link" type="text" id="text_link-C23" name="link">
+                <span class="tool add_link" title="insert link" id="C23"></span>
+                <span class="tool add_break" title="add line break" id="C23"></span>
+                <div class="aligner_wrapper">
+                    <span class="tool aligner left" name="left" title="Left Align Module" id="C23"></span>
+                    <span class="tool aligner center" name="center" title="Center Module" id="C23"></span>
+                    <span class="tool aligner right" name="right" title="Right Align Module" id="C23"></span>
+                </div>
+                <div class="fontSizes">
+                    <span class="add_pre" title="new paragraph" id="C23"></span>
+                    <span class="add_h1" title="heading 1" id="C23"></span>
+                    <span class="add_h2" title="heading 2" id="C23"></span>
+                    <span class="add_h3" title="heading 3" id="C23"></span>
+                    <span class="add_h4" title="heading 4" id="C23"></span>
+                    <span class="add_sm" title="small text" id="C23"></span>
+                </div>
+                
+              </div>
+              <textarea class="longArea" placeholder="Message..." ng-model="vm.contentC2" id="editor-C23"></textarea>
+            </form>
+          </div>
+
+          <div class="form" id="formC3">
+            <h4>MD-C3 Enter Your Message</h4>
+            <div class="cta-custom">
+                <form>
+                    <input class="trackContentParams col-100" type="text" name="cpBg" placeholder="Module Background Color" ng-model="bgC3">
+                    <input class="trackContentParams col-mid" type="text" name="cpBg" placeholder="Module top space" ng-model="topPadC3">
+                    <input class="trackContentParams col-mid" type="text" name="cpBg" placeholder="Module bottom space" ng-model="botPadC3">
+                </form>
+            </div>
+            <form>
+              <div class="controls">
+                <input class="col-hex" type="text" id="col-pal-C3" name="link">
+                <span class="add_col" id="C3"></span>
+
+                <input class="text-link" type="text" id="text_link-C3" name="link">
+                <span class="tool add_link" title="insert link" id="C3"></span>
+                <div class="aligner_wrapper">
+                    <span class="tool aligner left" name="left" title="Left Align Module" id="C3"></span>
+                    <span class="tool aligner center" name="center" title="Center Module" id="C3"></span>
+                    <span class="tool aligner right" name="right" title="Right Align Module" id="C3"></span>
+                </div>
+                <div class="fontSizes">
+                    <span class="add_pre" title="new paragraph" id="C3"></span>
+                    <span class="add_h1" title="heading 1" id="C3"></span>
+                    <span class="add_h2" title="heading 2" id="C3"></span>
+                    <span class="add_h3" title="heading 3" id="C3"></span>
+                    <span class="add_h4" title="heading 4" id="C3"></span>
+                    <span class="add_sm" title="small text" id="C3"></span>
+                </div>
+                <span class="tool add_break" title="add line break" id="C3"></span>
+              </div>
+              <textarea class="longArea" placeholder="Message..." ng-model="vm.contentC3" id="editor-C3"></textarea>
+            </form>
+          </div>
+
+          <div class="form" id="formD1">
+            <h4>MD-D1 Enter your T&Cs</h4>
+            <div class="cta-custom">
+                <form>
+                    <input class="randVal col-100" type="text" name="cpBg" placeholder="Module top space" ng-model="vertPadD1">
+                </form>
+            </div>
+            <form id="changer"> <!-- terms title -->
+                <input class="col-60" type="text" name="title" placeholder="T&amp;C's title" ng-model="termsTitle" ng-hide="hidePromoTermsFields">
+                <button class="col-40" ng-click="hidePromoTermsFields=true;hidePromoTerms=false" ng-init="hidePromoTerms=true" ng-hide="hidePromoTermsFields">Remove component</button>
+                <input style="display:none!important;" class="push-bottom col-mid" type="text" name="title" placeholder="unsubscribe" ng-model="unsubscribeLink">
+                <input style="display:none!important;" class="push-bottom col-mid" type="text" name="title" placeholder="Terms and Conditions" ng-model="termsLink">
+                <button class="lang_btn" id="en">EN</button>
+                <button class="lang_btn" id="de">DE</button>
+                <button class="lang_btn" id="se">SE</button>
+                <button class="lang_btn" id="fi">FI</button> 
+            </form>
+
+            <form ng-hide="hidePromoTermsFields">
+              <div class="controls">
+                <input class="col-hex" type="text" id="col-pal-4" name="link">
+                <span class="add_col" id="4"></span>
+
+                <input class="text-link" type="text" id="text_link-4" name="link">
+                <span class="add_link" id="4"></span>
+
+                <div class="fontSizes">
+                    <span class="add_pre" title="new paragraph" id="4"></span>
+                    <span class="add_h1" title="heading 1" id="4"></span>
+                    <span class="add_h2" title="heading 2" id="4"></span>
+                    <span class="add_h3" title="heading 3" id="4"></span>
+                    <span class="add_h4" title="heading 4" id="4"></span>
+                    <span class="add_sm" title="small text" id="4"></span>
+                </div>
+                <span class="add-list" id="4">Add List</span>
+                <span class="add_break" title="add line break" id="4"></span>
+              </div>
+              <textarea class="track-val" placeholder="Message..." ng-model="vm.contentTerms" id="editor-4"></textarea>
+            </form>
+          </div>
+
+          <div class="form" id="formE1">
+            <h4>MD-E1 Enter your message</h4>
+            
+            <form>
+              <h2>Module Background</h2>
+              <div class="img">
+                <input class="track-val col-100" type="text" name="imagelink" placeholder="module background color" ng-model="moduleColE1">
+              </div>
+            </form>
+            <form>
+              <h2>Columns Width</h2>
+              <div class="img">
+                <small>Widths must add up to 580px maximum</small>
+                <input class="track-val col-mid" type="text" name="imagelink" placeholder="left column width" ng-model="leftColE1">
+                <input class="track-val col-mid" type="text" name="imgLink" placeholder="right column width" ng-model="rightColE1">
+              </div>
+            </form>
+
+            <form>
+              <h2>Left Column</h2>
+              <div class="img">
+                <input class="track-val col-100 image-icon" id="img-src-input" type="text" name="imagelink" ng-model="imgSrcE1">
+                <input class="track-val col-mid" id="img-link" type="text" name="imgLink" placeholder="image link" ng-model="imgLinkE1">
+                <input class="track-val col-mid" type="text" name="title" placeholder="Image Alt Text" ng-model="altTxtE1">
+
+                <input class="track-val col-30fit" type="text" name="imgWidth" placeholder="image width in %" ng-model="imgWidthE1">
+                <input class="track-val col-30fit" type="text" name="space1" placeholder="top space" ng-model="topSpaceE1">
+                <input class="track-val col-30fit" type="text" name="space2" placeholder="bottom space" ng-model="bottomSpaceE1">
+                <input class="track-val col-mid" type="text" name="space3" placeholder="left space" ng-model="leftSpaceE1">
+                <input title="Value: left, center, right" class="track-val col-mid" type="text" name="align" placeholder="image alignment" ng-model="alignE1">
+              </div>
+            </form>
+
+            <form>
+              <h2>Right Column</h2>
+              <div class="img">
+                <input class="track-val col-mid" type="text" name="tableAlign" placeholder="Table Alignment" ng-model="tableAlignE1">
+                <input class="track-val col-mid" type="text" name="space1" placeholder="top space" ng-model="topContentSpaceE1">
+                <input class="track-val col-mid" type="text" name="space1" placeholder="bottom space" ng-model="bottomContentSpaceE1">
+                <input title="Value: left, right, justify" class="track-val col-mid" type="text" name="space1" placeholder="Text Alignment" ng-model="contentAlignE1">
+                
+                <div class="controls">
+                <input class="col-hex" type="text" id="col-pal-E1" name="link">
+                <span class="add_col" id="E1"></span>
+
+                <input class="text-link" type="text" id="text_link-E1" name="link">
+                <span class="tool add_link" id="E1"></span>
+                <!-- <div class="aligner_wrapper">
+                    <span class="tool aligner left" name="left" title="Left Align Module" id="E1"></span>
+                    <span class="tool aligner center" name="center" title="Center Module" id="E1"></span>
+                    <span class="tool aligner right" name="right" title="Right Align Module" id="E1"></span>
+                </div> -->
+                <div class="fontSizes">
+                    <span class="add_pre" title="new paragraph" id="E1"></span>
+                    <span class="add_h1" title="heading 1" id="E1"></span>
+                    <span class="add_h2" title="heading 2" id="E1"></span>
+                    <span class="add_h3" title="heading 3" id="E1"></span>
+                    <span class="add_h4" title="heading 4" id="E1"></span>
+                    <span class="add_sm" title="small text" id="E1"></span>
+                </div>
+                <span class="tool add_break e1" title="add line break" id="E1"></span>
+              </div>
+              <textarea placeholder="Message..." ng-model="vm.columnTextE1" id="editor-E1"></textarea>
+              </div>
+            </form>
+          </div>
+
+          <div class="form" id="formF1">
+            <h4>MD-F1 Edit help message</h4>
+            <form>
+
+              <div class="controls">
+                <input class="col-hex" type="text" id="col-pal-F1" name="link">
+                <span class="add_col" id="F1"></span>
+
+                <input class="text-link" type="text" id="text_link-F1" name="link">
+                <span class="add_link" id="F1"></span>
+
+                <div class="fontSizes">
+                    <span class="add_pre" title="new paragraph" id="F1"></span>
+                    <span class="add_h1" title="heading 1" id="F1"></span>
+                    <span class="add_h2" title="heading 2" id="F1"></span>
+                    <span class="add_h3" title="heading 3" id="F1"></span>
+                    <span class="add_h4" title="heading 4" id="F1"></span>
+                    <span class="add_sm" title="small text" id="F1"></span>
+                </div>
+                <span class="add_break" title="add line break" id="F1"></span>
+              </div>
+              <textarea class="track-val" placeholder="Message..." ng-model="vm.helpEdit" id="editor-F1"></textarea>
+              <div class="languages_btn_wrapper">
+                  <button class="lang_btn greyText" id="en">EN</button>
+                  <button class="lang_btn greyText" id="de">DE</button>
+                  <button class="lang_btn greyText" id="se">SE</button>
+                  <button class="lang_btn greyText" id="fi">FI</button> 
+                  <button class="lang_btn greyText" id="ru">RU</button> 
+              </div>
+              
+            </form>
+          </div>
+
+          <div class="form" id="formG1">
+            <h4>MD-G1 Edit your footer</h4>
+            <form id="formG1">
+              <div class="controls">
+                <input class="col-hex" type="text" id="col-pal-G1" name="link">
+                <span class="add_col" id="G1"></span>
+
+                <input class="text-link" type="text" id="text_link-G1" name="link">
+                <span class="add_link" id="G1"></span>
+
+                <div class="fontSizes">
+                    <span class="add_pre" title="new paragraph" id="G1"></span>
+                    <span class="add_h1" title="heading 1" id="G1"></span>
+                    <span class="add_h2" title="heading 2" id="G1"></span>
+                    <span class="add_h3" title="heading 3" id="G1"></span>
+                    <span class="add_h4" title="heading 4" id="G1"></span>
+                    <span class="add_sm" title="small text" id="G1"></span>
+                </div>
+                <span class="add_break" title="add line break" id="G1"></span>
+              </div>
+              <textarea class="track-val" placeholder="Message..." ng-model="vm.footerEdit" id="editor-G1"></textarea>
+
+              <div class="languages_btn_wrapper">
+                  <button class="lang_btn greyText" id="en">EN</button>
+                  <button class="lang_btn greyText" id="de">DE</button>
+                  <button class="lang_btn greyText" id="se">SE</button>
+                  <button class="lang_btn greyText" id="fi">FI</button> 
+                  <button class="lang_btn greyText" id="ru">RU</button> 
+              </div>
+            </form>
+          </div>
+
+          <div class="form" id="formH1">
+            <h4>CP-H1 Enter CTA parameters</h4>
+            <br>
+            <div class="form-wrapper cta-custom">
+
+                <!-- Module Background -->
+                <form>
+                  <h2>Module Background Color</h2>
+                  <input id="CTA" class="track-val col-100" type="text" name="content" placeholder="Module Background Color" ng-model="modH1Bg">
+                </form>
+
+                <!-- CTA Content -->
+                <form>
+                  <h2>CTA Content</h2>
+                  <input id="CTA" class="track-val col-60" type="text" name="content" placeholder="CTA content" ng-model="CTAContent">
+                  <input id="CTA" class="track-val col-40" type="text" name="link" placeholder="Link" ng-model="CTALink">
+                </form>
+
+
+                <!-- CTA Colors -->
+                <form>
+                    <h2>CTA Colors</h2>
+                    <input class="track-val col-mid" id="CTA" type="text" name="bg-col" placeholder="background color" ng-model="cta_bg">
+                    <input class="track-val col-mid" id="CTA" type="text" name="bg-col" placeholder="text color" ng-model="cta_txt_col">
+                </form>
+
+
+                <!-- CTA Vertical Space -->
+                <form>
+                  <h2>CTA Vertical Space</h2>
+                  <input class="track-val col-mid" id="CTA" type="text" name="bg-col" placeholder="top space" ng-model="cta_top_sp">
+                  <input class="track-val col-mid" id="CTA" type="text" name="bg-col" placeholder="bottom space" ng-model="cta_bottom_sp">
+                </form>
+
+                <!-- CTA Border Radius -->
+                <form>
+                  <h2>CTA Borders</h2>
+                  <input class="track-val col-mid" id="CTA" type="text" name="bg-col" placeholder="border radius" ng-model="cta_radius">
+                  <input class="track-val col-mid" id="CTA" type="text" name="bg-col" placeholder="radius MSO in %" ng-model="cta_radius_mso">
+                </form>
+
+                <!-- CTA width -->
+                <form>
+                  <h2>CTA Width</h2>
+                  <input class="track-val cta-width col-100" id="CTA" type="text" name="bg-col" placeholder="Width. Minimum width:100px" ng-model="cta_width">
+                </form>
+
+                <!-- CTA Font Size -->
+               <!--  <form>
+                  <h2>CTA Font Size</h2>
+                  <input class="col-100" id="CTA" type="text" name="bg-col" placeholder="font size" ng-model="cta_font_size">
+                </form> -->
+            </div>
+          </div>
+
+          <div class="form" id="formH2">
+            <h4>CP-H2 Enter CTA Parameters</h4>
+            <br>
+            <div class="form-wrapper cta-custom">
+
+                <!-- Module Background -->
+                <form>
+                  <h2>Module Background Color</h2>
+                  <input id="CTA" class="track-val col-100" type="text" name="content" placeholder="Module Background Color" ng-model="modH2Bg">
+                </form>
+
+                <!-- CTA Content -->
+                <form>
+                  <h2>CTA Content</h2>
+                  <input id="CTA" class="track-val col-60" type="text" name="content" placeholder="CTA content" ng-model="CTAContentH2">
+                  <input id="CTA" class="track-val col-40" type="text" name="link" placeholder="Link" ng-model="CTALinkH2">
+                </form>
+
+
+                <!-- CTA Colors -->
+                <form>
+                    <h2>CTA Colors</h2>
+                    <input class="track-val col-mid" id="CTA" type="text" name="bg-col" placeholder="background color" ng-model="cta_bgH2">
+                    <input class="track-val col-mid" id="CTA" type="text" name="bg-col" placeholder="text color" ng-model="cta_txt_colH2">
+                </form>
+
+                <!-- CTA Vertical Space -->
+                <form>
+                  <h2>CTA Vertical Space</h2>
+                  <input class="track-val col-mid" id="CTA" type="text" name="bg-col" placeholder="top space" ng-model="cta_top_spH2">
+                  <input class="track-val col-mid" id="CTA" type="text" name="bg-col" placeholder="bottom space" ng-model="cta_bottom_spH2">
+                </form>
+
+                <!-- CTA Border Radius -->
+                <form>
+                  <h2>CTA Borders</h2>
+                  <input class="track-val col-mid" id="CTA" type="text" name="bg-col" placeholder="border radius" ng-model="cta_radiusH2">
+                  <input class="track-val col-mid" id="CTA" type="text" name="bg-col" placeholder="radius MSO in %" ng-model="cta_radius_msoH2">
+                </form>
+
+                <!-- CTA width -->
+                <form>
+                  <h2>CTA Width</h2>
+                  <input class="track-val cta-width col-100" id="CTA" type="text" name="bg-col" placeholder="Width. Minimum width:100px" ng-model="cta_width">
+                </form>
+
+                <!-- CTA Font Size -->
+                <!-- <form>
+                  <h2>CTA Font Size</h2>
+                  <input class="col-100" id="CTA" type="text" name="bg-col" placeholder="font size" ng-model="cta_font_size">
+                </form> -->
+            </div>
+          </div>
+
+          <div class="form" id="formK1">
+            <h4>MD-K1 Update games list</h4>
+            <br>
+            <form>
+              <h2>Module Styles</h2>
+                <input class="track-val col-mid" placeholder="Module Background Color" type="text" name="modBg" ng-model="modBgK1">
+                <input class="randVal col-mid" placeholder="Thumbs Container Width" type="text" name="modBg" ng-model="thumbsWrapperWidth">
+                <input class="track-val col-mid" type="text" name="imgLink" placeholder="Top Space" ng-model="topSpaceK1">
+                <input class="track-val col-mid" type="text" name="title" placeholder="Bottom Space" ng-model="bottomSpaceK1">
+            </form>
+
+            <form>
+                <input class="track-val" type="text" name="title" placeholder="Enter Title" ng-model="vm.content9">
+                <input class="track-val" type="text" name="title color" placeholder="Text Color" ng-model="titleK1Col">
+            </form>
+            <span data-brackets-id="33178" id="lockEN1" class="lockFIelds" title="Lock link fields for quick editing"></span>
+            <form>
+              <h2>Left Top Column</h2>
+                <div ng-show="isActiveK1" ng-init="isActiveK1=false">
+                    <input class="track-val image-icon col-60" id="img-src-input" type="text" name="imagelink" ng-model="imgSrc9a"> 
+                    <input class="lockEN1 track-val col-40" id="img-link" type="text" name="imgLink" placeholder="image link" ng-model="imgLink9a">
+                    <input class="track-val col-100" type="text" name="title" placeholder="Image Alt Text" ng-model="altTxt9a">
+                </div>
+                
+                <button class="col-100 greyText" ng-click="isActiveK1=true" ng-hide="isActiveK1">Add Thumbnail</button>
+                <button class="col-10 negative" ng-click="isActiveK1=false" ng-show="isActiveK1">X</button>
+            </form>
+
+            <form>
+                <h2>Center Top Column</h2>
+                <div ng-show="isActiveK2" ng-init="isActiveK2=false">
+                    <input class="track-val image-icon col-60" id="img-src-input" type="text" name="imagelink" ng-model="imgSrc9b">
+                    <input class="lockEN1 track-val col-40" id="img-link" type="text" name="imgLink" placeholder="image link" ng-model="imgLink9b">
+                    <input class="track-val col-100" type="text" name="title" placeholder="Image Alt Text" ng-model="altTxt9b">
+                </div>
+
+                <button class="col-100 greyText" ng-click="isActiveK2=true" ng-hide="isActiveK2">Add Thumbnail</button>
+                <button class="col-10 negative" ng-click="isActiveK2=false" ng-show="isActiveK2">X</button>
+
+            </form>
+
+            <form>
+                <h2>Right Top Column</h2>
+                <div ng-show="isActiveK3" ng-init="isActiveK3=false">
+                    <input class="track-val image-icon col-60" id="img-src-input" type="text" name="imagelink" ng-model="imgSrc9c">
+                    <input class="lockEN1 track-val col-40" id="img-link" type="text" name="imgLink" placeholder="image link" ng-model="imgLink9c">
+                    <input class="track-val col-100" type="text" name="title" placeholder="Image Alt Text" ng-model="altTxt9c">
+                </div>
+                <button class="col-100 greyText" ng-click="isActiveK3=true" ng-hide="isActiveK3">Add Thumbnail</button>
+                <button class="col-10 negative" ng-click="isActiveK3=false" ng-show="isActiveK3">X</button>
+            </form>
+
+            <form id="extraThumb">
+                <h2>Extra Top Thumb</h2>
+                <div class="extra" ng-show="isActiveK4" ng-init="isActiveK4=false">
+                    <input class="track-val image-icon col-60" id="img-src-input" type="text" name="imagelink" ng-model="imgSrcEx1">
+                    <input class="lockEN1 track-val col-40" id="img-link" type="text" name="imgLink" placeholder="image link" ng-model="imgLinkEx1">
+                    <input class="track-val col-100" type="text" name="title" placeholder="Image Alt Text" ng-model="altTxtEx1">
+                </div>
+
+                <button class="col-100 greyText" ng-click="isActiveK4=true" ng-hide="isActiveK4">Add Extra Thumbnail 1</button>
+                <button class="col-10 negative" ng-click="isActiveK4=false" ng-show="isActiveK4">X</button>
+
+            </form>
+
+            <form>
+                <h2>Left Bottom Column</h2>
+                <div class="extra" ng-show="isActiveK5" ng-init="isActiveK5=false">
+                    <input class="track-val image-icon col-60" id="img-src-input" type="text" name="imagelink" ng-model="imgSrc9d">
+                    <input class="lockEN1 track-val col-40" id="img-link" type="text" name="imgLink" placeholder="image link" ng-model="imgLink9d">
+                    <input class="track-val col-100" type="text" name="title" placeholder="Image Alt Text" ng-model="altTxt9d">
+                </div>
+
+                <button class="col-100 greyText" ng-click="isActiveK5=true" ng-hide="isActiveK5">Add Thumbnail</button>
+                <button class="col-10 negative" ng-click="isActiveK5=false" ng-show="isActiveK5">X</button>
+            </form>
+
+            <form>
+                <h2>Center Bottom Column</h2>
+                <div class="extra" ng-show="isActiveK6" ng-init="isActiveK6=false">
+                    <input class="track-val image-icon col-60" id="img-src-input" type="text" name="imagelink" ng-model="imgSrc9e">
+                    <input class="lockEN1 track-val col-40" id="img-link" type="text" name="imgLink" placeholder="image link" ng-model="imgLink9e">
+                    <input class="track-val col-100" type="text" name="title" placeholder="Image Alt Text" ng-model="altTxt9e">
+                </div>
+
+                <button class="col-100 greyText" ng-click="isActiveK6=true" ng-hide="isActiveK6">Add Thumbnail</button>
+                <button class="col-10 negative" ng-click="isActiveK6=false" ng-show="isActiveK6">X</button>
+            </form>
+
+            <form>
+              <h2>Left Bottom Column</h2>
+                <div class="extra" ng-show="isActiveK7" ng-init="isActiveK7=false">
+                    <input class="track-val image-icon col-60" id="img-src-input" type="text" name="imagelink" ng-model="imgSrc9f">
+                    <input class="lockEN1 track-val col-40" id="img-link" type="text" name="imgLink" placeholder="image link" ng-model="imgLink9f">
+                    <input class="track-val col-100" type="text" name="title" placeholder="Image Alt Text" ng-model="altTxt9f">
+                </div>
+
+                <button class="col-100 greyText" ng-click="isActiveK7=true" ng-hide="isActiveK7">Add Thumbnail</button>
+                <button class="col-10 negative" ng-click="isActiveK7=false" ng-show="isActiveK7">X</button>
+
+            </form>
+
+            <form id="extraThumb">
+                <h2>Extra Bottom Thumb</h2>
+                <div class="extra" ng-show="isActiveK8" ng-init="isActiveK8=false">
+                    <input class="track-val image-icon col-60" id="img-src-input" type="text" name="imagelink" ng-model="imgSrcEx2">
+                    <input class="lockEN1 track-val col-40" id="img-link" type="text" name="imgLink" placeholder="image link" ng-model="imgLinkEx2">
+                    <input class="track-val col-100" type="text" name="title" placeholder="Image Alt Text" ng-model="altTxtEx2">
+                </div>
+
+                <button class="col-100 greyText" ng-click="isActiveK8=true" ng-hide="isActiveK8">Add Extra Thumbnail 2</button>
+                <button class="col-10 negative" ng-click="isActiveK8=false" ng-show="isActiveK8">X</button>
+
+            </form>
+
+            <form class="form-block">
+                <h2>Adjust Spaces Inbetween Thumbnails</h2>
+                <span data-brackets-id="33231" id="lockVals1" class="lockFIelds" title="Lock fields for quick editing"></span>
+                <input class="lockVals1 track-val col-mid" type="text" name="bg-col" placeholder="Top Left Space" ng-model="topLeftSpace">
+                <input class="lockVals1 track-val col-mid" type="text" name="bg-col" placeholder="Top Middle Space" ng-model="topMidSpace">
+                <input class="lockVals1 track-val col-mid" type="text" name="bg-col" placeholder="Top Right Space" ng-model="topRightSpace">
+                <br><br>
+                <input class="lockVals1 track-val col-mid" type="text" name="bg-col" placeholder="Bottom Left Space" ng-model="botLeftSpace">
+                <input class="lockVals1 track-val col-mid" type="text" name="bg-col" placeholder="Bottom Middle Space" ng-model="botMidSpace">
+                <input class="lockVals1 track-val col-mid" type="text" name="bg-col" placeholder="Bottom Right Space" ng-model="botRightSpace">
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- MARKUP GENERATOR -->
+      <div class="btn-wrapper">
+        <span></span>
+        <div class="btn btn-gen left">
+            GENERATE MARKUP
+        </div>
+
+        <div class="testingPanel right">
+            <div class="btn btn-preview">
+                PREVIEW EMAIL
+            </div>
+
+            <div class="devices">
+                <i title="DESKTOP VIEW" class="device-icons desktop-device fa fa-desktop" aria-hidden="true"></i>
+                <i title="MOBILE VIEW" class="device-icons inactive-device mobile-device fa fa-mobile" aria-hidden="true"></i>
+            </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="email-wrapper">
+      <div class="instructor-2">
+        
+        <div class="dash-border">
+            <div class="fileFoundNotif">
+                There is a template content file in the system. Click the button below to generate campaign using data from the template file.
+            </div>
+
+            <img class="userTempGen" id="EN" src="./assets/imgs/EN.jpg">
+            <img class="userTempGen" id="DE" src="./assets/imgs/DE.jpg">
+            <img class="userTempGen" id="SE" src="./assets/imgs/SE.jpg">
+            <img class="userTempGen" id="FI" src="./assets/imgs/FI.jpg">
+            <img class="userTempGen" id="RU" src="./assets/imgs/RU.jpg">
+
+            <span>Dont have a template?<br><span id="manualBuild">Build campaign manually instead</span></span>
+        </div>
+      </div>
+
+
+
+      <!-- DARK BOX PAGE DEACTIVATOR -->
+      <div class="disable-page"></div>
+
+      <!-- RAW HTML PANEL -->
+      <div class="raw-html">
+        <span class="close"></span>
+        <div class="controls">
+          <span id="clean">CLEAN CODE</span>
+          <span id="copy">COPY ALL</span>
+        </div>
+
+        <div class="email-title code_input_wrapper">
+            <input id="email-title" type="text" name="" placeholder="enter your email's title">
+            <button id="insert-title">insert title</button>
+        </div>
+
+        <div class="email-insta code_input_wrapper">
+            <input id="email-insta" type="text" name="" placeholder="enter your instant message">
+            <button id="insert-insta">insert instant Message</button>
+        </div>
+
+        <!-- google Tracking Pixel form -->
+        <div class="pixel-tracker code_input_wrapper">
+            <input id="pixel-tracker" type="text" name="" placeholder="enter pixel link">
+            <button id="insert-pixel">insert pixel</button>
+        </div>
+
+        <!-- CODE IS GENERATED IN THIS PARENT --> 
+        <div id="boilerplate-header" class="boilerplate" contenteditable='true'>
+            <!--<!doctype html> <html xmlns=http://www.w3.org/1999/xhtml ng-app=email xmlns:v=urn:schemas-microsoft-com:vml xmlns:o=urn:schemas-microsoft-com:office:office> <head> <title></title> <meta charset="utf-8" http-equiv="Content-Type"/> <style type="text/css"> body{font-family: 'Lato', sans-serif !important;}table{font-family: 'Lato', sans-serif !important; table-layout: fixed !important;}.icon{font-family: 'Open Sans',Helvetica,Arial,sans-serif!important; font-weight:700; font-size:18px; margin:8px; color:#fff; border-radius: 50px; cursor:pointer;}.fb{background: #3b5998;}.fb:hover{background:#203767;}.tw{background:#1da1f2;}.tw:hover{background:#097ec5;}.go{background:#df554a; font-size: 14px; padding: 7px 6px;}.go:hover{background:#bd2f24;}.in{background:#007ab5; font-size: 16px; padding: 6.5px 8px;}.in:hover{background:#005077}.btn-light:hover{background:#e6e6e6 !important;}.dark-link:hover span{color: #a73c46 !important;}h2{margin: 0;}a.about font:hover, a.service font:hover, a.contact font:hover{color: #000000 !important;}.top-links h2{font-weight: 100 !important; color: #555555;}.footer-link:hover{text-decoration: underline !important;}.footer-link:hover span{color:#404040 !important;}.facebook:hover font{color:#3b5998;}.twitter:hover font{color:#1da1f2;}.google:hover font{color:#dd4d40;}.linkedin:hover font{color:#007bb6;}.email-wrapper{width:70%; display: inline-block;}@media screen and (max-width:640px){#two-col-img {width: 100%!important;
+          }.textCenter{text-align:center!important;padding-bottom:14px!important;} .section-wrapper{width:100% !important;}.thumb_wrapper{width: 100%; text-align: center;}.thumb_wrapper img{width: 64% !important;}.main_wrapper{width: 100%;}.letter_content, .action_content, .help_content, .credentials_content, .banner{width:95% !important;}#banner{width: 100%;}.CTA_btn{width: 60%;}.payments{width: 98% !important;}.logo{width: 150px;}}@media screen and (max-width:430px){.thumb_wrapper img{width: 85% !important;}.CTA_btn{width: 85%;}}@media only screen and (max-width: 640px){.btn-dark, .btn-dark-wrapper{width: 212px !important;}.newgames{background-color: #0089ff!important;}.deviceWidth{width: 440px !important; padding: 0;}.deviceWidth.posterMobile{width: 476px !important;}.hideForMobile{display: none !important;}.removePaddingForMobile{padding: 0 !important;}.navPaddingForMobile{padding: 20px !important;}.titlePaddingForMobile{padding: 15px 20px 0 20px !important;}.textPaddingForMobile{padding: 15px 20px 15px 20px !important;}.logo{margin-left: auto; margin-right: auto; width: 217px!important;}.icon{padding-right: 10px!important;}.firstthreeGames{padding-bottom: 0px!important;}.icon-mga, .icon-gpwa, .icon-18, .icon-youtube, .icon-facebook{margin-left: auto; margin-right: auto;}.footerTextTitle{padding-top: 30px!important;}.deviceWidth.socilaIcons{width: 40px !important;}.deviceWidth.licenses{width: 74px !important;}.game{width: 100% !important;}.vert-space, .horiz-space{padding:0!important;}.games_list{width:100%!important;}}@media only screen and (max-width: 479px){.newgames{background-color: #0089ff!important;}ul, ol{padding-left: 20px}.deviceWidth{width: 350px !important; padding: 0;}.deviceWidth.posterMobile{width: 379px !important;}.hideForMobile{display: none !important;}.removePaddingForMobile{padding: 0 !important;}.navPaddingForMobile{padding: 20px !important;}.titlePaddingForMobile{padding: 15px 20px 0 20px !important;}.textPaddingForMobile{padding: 15px 20px 15px 20px !important;}.greyBg{background-color: #ffffff!important;}.button2outer, .button2{width: 230px!important;}.icon{padding-right: 10px!important;}.logo{margin-left: auto; margin-right: auto; width: 150px!important;}.topText, .heading, .title{text-align: left!important;}.icon-mga, .icon-gpwa, .icon-18, .icon-youtube, .icon-facebook{margin-left: auto; margin-right: auto;}.icon-18, .icon-youtube, .icon-facebook{width: 40px;}.footerTextTitle{padding-top: 30px!important;}}@media screen and (max-width: 800px){table[class="responsive-quote"]{width: 100% !important; height: auto !important; margin: 8px 0 !important; display: block !important;}}@media only screen and (max-width:368px){.deviceWidth{width:265px!important}.btn-dark,.btn-dark-wrapper,.deviceWidth.logo{width:150px!important}h6{font-size:18px!important}h3{font-size:13px}a.btn-dark{font-size:20px!important}.footerText{font-size:11px!important}.footer-links{font-size:10px!important}}</style></head><body style="background: #f1f1f1;padding:0; margin:0;"><font></font>-->
+        </div> <!-- end boilerplate-header -->
+
+        <div id="code" class="code boilerplate" contenteditable='true'></div>
+
+        <div id="boilerplate-footer" class="boilerplate" contenteditable='true'>
+             <!-- <img /></body>
+            </html> -->
+        </div> <!-- end boilerplate-footer -->
+      </div>
+
+      <div class="instructor-1">
+        <span>Start by selecting the components that you want to add in your mailer from this side panel</span>
+      </div>
+
+      <div class="email-extract">
+        <!-- main content wrapper -->
+        <table align="center" width="100%" class="template" cellspacing="0" cellpadding="0" style="background:#f1f1f1;margin-left:auto; margin-right:auto; table-layout:fixed; cursive;">
+          <tbody>
+            <tr class="main_content">
+              <td id="email-template"></td>
+            </tr>
+          </tbody>
+        </table>
+      </div> <!-- end .email-extract -->
+    </div>
+
+  </body>
+</html>

@@ -1,0 +1,36 @@
+.mail-templates {
+    columns: 4 200px;
+    column-gap: 1rem;
+    
+    a {
+        width: 150px;
+        color: white;
+        margin: 0 1rem 1rem 0;
+        display: inline-block;
+        width: 100%;
+        text-align: center;
+        transition: border .14s ease-out, box-shadow .14s ease-out, scale .14s ease-out;
+        border:2px solid #e0e6ee;
+        
+        &:hover {
+            border:2px solid #0088fe;
+            box-shadow: 0 0px 7px 0px #c9cdd4;
+            scale:1.026;
+            z-index:100;
+            
+        }
+        
+        img {
+            width:100%;
+        }
+    }
+}
+
+
+//  @for $i from 1 through 36 { 
+//    div:nth-child(#{$i}) {
+//      $h: (random(400) + 100) + px;
+//      height: $h;
+//      line-height: $h;
+//    }
+//  }

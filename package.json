@@ -1,0 +1,24 @@
+{
+  "name": "cmd-editor",
+  "version": "1.0.0",
+  "description": "email design editor",
+  "main": "Gruntfile.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Omar Abela : EEL",
+  "license": "ISC",
+  "devDependencies": {
+    "grunt": "^1.6.1",
+    "grunt-contrib-cssmin": "^1.0.2",
+    "grunt-contrib-sass": "^1.0.0",
+    "grunt-contrib-watch": "^1.1.0"
+  },
+  "dependencies": {
+    "angular-local-storage": "^0.7.1",
+    "angular-ui-tinymce": "^0.0.19",
+    "angularjs-color-picker": "^3.4.8",
+    "ngstorage": "^0.3.11",
+    "tinymce": "^6.7.0"
+  }
+}
